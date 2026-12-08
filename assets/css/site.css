@@ -4213,3 +4213,28 @@ body.locked-route .topbar .profile-dropdown{z-index:70}
 .cdg-bf-popup-close:hover{background:#ffe3f2}
 .cdg-bf-popup-close:focus-visible{outline:3px solid #9d0052;outline-offset:3px}
 @media(max-width:550px){.cdg-bf-popup-backdrop{padding:10px}.cdg-bf-popup-panel{width:min(calc(100vw - 20px),calc((100dvh - 20px)*1122/1402));max-height:calc(100dvh - 20px)}.cdg-bf-popup-close{top:7px;right:7px;width:34px;height:34px;font-size:24px}}
+
+
+/* Natal das Girls: mesma moldura dos demais destaques, arte integral e responsiva. */
+#app section.cdg-blackfriday-banner{
+  box-sizing:border-box!important;
+  aspect-ratio:auto!important;
+  isolation:isolate;
+  background:#421b56;
+  border-radius:20px;
+}
+#app section.cdg-blackfriday-banner::before{
+  content:"";position:absolute;inset:-20px;z-index:-1;
+  background:linear-gradient(rgba(59,15,64,.4),rgba(59,15,64,.4)),url('../images/natal-das-girls-banner.webp') center/cover no-repeat;
+  filter:blur(18px);
+}
+#app section.cdg-blackfriday-banner>img{object-fit:contain!important;position:relative;z-index:0;}
+@media(min-width:992px){
+  #app section.cdg-blackfriday-banner{height:clamp(380px,32vw,455px)!important;min-height:0!important;max-height:455px!important;}
+}
+@media(min-width:651px) and (max-width:991px){
+  #app section.cdg-blackfriday-banner{height:365px!important;min-height:0!important;max-height:365px!important;}
+}
+@media(max-width:650px){
+  #app section.cdg-blackfriday-banner{height:clamp(255px,74vw,300px)!important;min-height:0!important;max-height:300px!important;border-radius:12px!important;}
+}
