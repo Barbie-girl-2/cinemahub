@@ -4061,7 +4061,7 @@ body.locked-route .topbar .profile-dropdown{z-index:70}
 
 /* Black Friday: arte integral com CTA sobre a faixa rosa inferior */
 .cdg-blackfriday-banner{position:relative;width:100%;aspect-ratio:1436/492;overflow:hidden;border-radius:20px;background:#f78acb}
-.cdg-blackfriday-banner>img{display:block;width:100%;height:100%;object-fit:fill}
+.cdg-blackfriday-banner>picture>img{display:block;width:100%;height:100%;object-fit:fill}
 .cdg-blackfriday-cta{position:absolute;left:29.5%;top:74.2%;width:40.8%;height:12.5%;display:flex;align-items:center;justify-content:center;text-decoration:none;color:#fff!important;font-weight:900;font-size:clamp(12px,2.4vw,38px);letter-spacing:.025em;text-shadow:0 2px 5px #7e004a;z-index:2;border-radius:80px}
 .cdg-blackfriday-cta:hover{background:rgba(255,255,255,.12)}
 .cdg-blackfriday-banner .home-carousel-arrows{position:absolute;inset:0;pointer-events:none;display:flex;align-items:center;justify-content:space-between;padding:0 12px;z-index:3}
@@ -4164,11 +4164,6 @@ body.locked-route .topbar .profile-dropdown{z-index:70}
 #app .cdg-price-before del{text-decoration:line-through;text-decoration-thickness:1.5px;}
 #app .cdg-price-after{font-size:16px;color:#c31067;font-weight:700;}
 #app .cdg-price-after strong{font-size:1.3em;color:#d40b70;font-weight:850;}
-#app .cdg-card-price{padding:7px 4px 9px;background:#fff0f7;text-align:center;border-radius:0 0 17px 17px;}
-#app .cdg-card-price .cdg-price-comparison{gap:3px 6px;}
-#app .cdg-card-price .cdg-price-before{font-size:10.5px;}
-#app .cdg-card-price .cdg-price-after{font-size:11.5px;}
-#app .cdg-card-price .cdg-price-after strong{font-size:13px;}
 #app .cdg-locked-price-offer .cdg-price-comparison{justify-content:flex-start;align-items:baseline;gap:8px 15px;}
 #app .cdg-locked-price-offer .cdg-price-before{font-size:18px;}
 #app .cdg-locked-price-offer .cdg-price-after{font-size:22px;}
@@ -4186,7 +4181,7 @@ body.locked-route .topbar .profile-dropdown{z-index:70}
   aspect-ratio:1983 / 793!important;
   overflow:hidden!important;
 }
-#app .cdg-blackfriday-banner > img{
+#app .cdg-blackfriday-banner > picture > img{
   display:block!important;
   width:100%!important;
   height:100%!important;
@@ -4201,7 +4196,7 @@ body.locked-route .topbar .profile-dropdown{z-index:70}
     max-height:none!important;
     border-radius:12px!important;
   }
-  #app .cdg-blackfriday-banner > img{object-fit:contain!important;}
+  #app .cdg-blackfriday-banner > picture > img{object-fit:contain!important;}
 }
 
 /* Pop-up Black Friday: a caixa acompanha a proporção vertical real da arte. */
@@ -4225,10 +4220,10 @@ body.locked-route .topbar .profile-dropdown{z-index:70}
 }
 #app section.cdg-blackfriday-banner::before{
   content:"";position:absolute;inset:-20px;z-index:-1;
-  background:linear-gradient(rgba(59,15,64,.4),rgba(59,15,64,.4)),url('../images/natal-das-girls-banner.webp') center/cover no-repeat;
+  background:linear-gradient(rgba(59,15,64,.4),rgba(59,15,64,.4)),url('../images/natal-das-girls-desktop.webp') center/cover no-repeat;
   filter:blur(18px);
 }
-#app section.cdg-blackfriday-banner>img{object-fit:contain!important;position:relative;z-index:0;}
+#app section.cdg-blackfriday-banner>picture>img{object-fit:contain!important;position:relative;z-index:0;}
 @media(min-width:992px){
   #app section.cdg-blackfriday-banner{height:clamp(380px,32vw,455px)!important;min-height:0!important;max-height:455px!important;}
 }
@@ -4236,5 +4231,50 @@ body.locked-route .topbar .profile-dropdown{z-index:70}
   #app section.cdg-blackfriday-banner{height:365px!important;min-height:0!important;max-height:365px!important;}
 }
 @media(max-width:650px){
-  #app section.cdg-blackfriday-banner{height:clamp(255px,74vw,300px)!important;min-height:0!important;max-height:300px!important;border-radius:12px!important;}
+  #app section.cdg-blackfriday-banner{height:auto!important;min-height:0!important;max-height:none!important;border-radius:12px!important;}
+}
+
+/* Minha Lista */
+#app .cdg-save-wrap{position:relative;min-width:0;isolation:isolate}
+#app .cdg-save-wrap>button:first-child{width:100%;vertical-align:top}
+#app .cdg-save-wrap>.search-result-card{height:100%}
+#app .cdg-heart{position:absolute;top:7px;right:7px;z-index:5;display:inline-flex;align-items:center;justify-content:center;gap:8px;width:38px;height:38px;padding:0;border:1px solid #ffd3e9;border-radius:99px;background:#fffafd;color:#be1668;box-shadow:0 2px 9px #42082340;cursor:pointer;touch-action:manipulation;transition:background .15s,color .15s}
+#app .cdg-heart .icon{width:21px;height:21px;stroke:currentColor;stroke-width:2;fill:none}
+#app .cdg-heart[aria-pressed=true]{background:#ce106d;color:white;border-color:white}
+#app .cdg-heart[aria-pressed=true] .icon{fill:currentColor;stroke:none}
+#app .cdg-heart:focus-visible{outline:3px solid #741346;outline-offset:2px}
+#app .cdg-heart-detail{position:static;width:auto;height:auto;min-height:42px;font:inherit;font-size:14px;font-weight:700;margin:4px 0 16px;padding:9px 16px;box-shadow:0 2px 7px #8e195517}
+#app .cdg-list .filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+#app .cdg-list .pill{flex:0 0 auto;width:auto}
+@media(max-width:480px){#app .cdg-save-wrap>.cdg-heart{width:34px;height:34px;top:5px;right:5px}}
+#app .cdg-list .search-result-poster{aspect-ratio:2/3;background:linear-gradient(145deg,#fff4fa,#f8cfe2)}
+#app .cdg-list .search-result-poster img{object-fit:contain}
+#app .cdg-list .search-results-grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+
+#app section.cdg-blackfriday-banner > picture{display:block;width:100%;height:100%}
+@media(max-width:650px){
+  #app section.cdg-blackfriday-banner{height:auto!important;max-height:none!important;aspect-ratio:auto!important;background:#551948}
+  #app section.cdg-blackfriday-banner::before{content:none;background:none}
+  #app section.cdg-blackfriday-banner > picture{height:auto;aspect-ratio:5/4}
+  #app section.cdg-blackfriday-banner > picture > img{height:auto!important}
+  #app section.cdg-blackfriday-banner .home-carousel-arrows{display:none!important}
+  #app section.cdg-blackfriday-banner .cdg-hero-dots{position:relative;left:auto;bottom:auto;transform:none;justify-content:center;align-items:center;height:24px;gap:14px}
+  #app section.cdg-blackfriday-banner .hero-dot{position:relative;padding:0;border:0}
+  #app section.cdg-blackfriday-banner .hero-dot::after{content:"";position:absolute;inset:-8px -6px}
+  #app section.cdg-blackfriday-banner .cdg-blackfriday-full-link{bottom:24px}
+}
+
+/* Canal Disney */
+#app .cdg-disney-channel{display:flex;align-items:center;gap:clamp(20px,4vw,40px);max-width:750px;margin:32px auto;padding:clamp(18px,4vw,36px);border-radius:26px;border:1px solid #f6c6e3;background:linear-gradient(125deg,#f4eaff,#fff 52%,#fff2fa);box-shadow:0 12px 34px #92256815;color:#572245}
+#app .cdg-disney-channel>img{width:29%;border-radius:17px;box-shadow:0 6px 20px #63398829}
+#app .cdg-channel-status{display:inline-flex;align-items:center;gap:5px;color:#962067;font-size:13px;font-weight:700;background:#ffe4f2;border-radius:30px;padding:6px 12px}
+#app .cdg-disney-channel h2{font-size:clamp(23px,3vw,32px);line-height:1.18;margin:14px 0 10px;color:#921258}
+#app .cdg-disney-channel p{font-size:16px;line-height:1.55;margin:0 0 20px}
+#app .cdg-disney-channel a{display:inline-flex;align-items:center;justify-content:center;gap:9px;max-width:100%;text-align:center;min-height:48px;padding:12px 20px;border-radius:30px;color:white;font-size:15px;font-weight:700;text-decoration:none;background:linear-gradient(115deg,#cf116e,#9f197f);box-shadow:0 4px 12px #ad0e6629}
+#app .cdg-disney-channel a:hover{filter:brightness(.91)}
+#app .cdg-disney-channel a:focus-visible{outline:3px solid #652496;outline-offset:4px}
+@media(max-width:600px){
+ #app .cdg-disney-channel{flex-direction:column;text-align:center;gap:14px;margin:16px auto}
+ #app .cdg-disney-channel>img{width:92px}
+ #app .cdg-disney-channel a{width:100%;padding-inline:10px}
 }
