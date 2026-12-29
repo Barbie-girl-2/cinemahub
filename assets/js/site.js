@@ -7,17 +7,13 @@
   const STORE_ACCESS='cdg_access_permanent_v1';
   const PREVIOUS_STORE_ACCESS_KEYS=['cdg_preview_access_v1','cdg_preview_access_v2','cdg_preview_access_v3'];
   const STORE_FAV='cdg_preview_favs_v2';
-  const DEMO_CODES={'filmes-de-natal':'NATAL25',barbie:'BARBIEGIRL24',monster:'MONSTER50',winx:'WINX10',moranguinho:'M0RANGUINH055',espias:'TRES3',miraculous:'LADYBUG05',bratz:'BRATZ5X3','hello-kitty':'KITTY02',cinelove:'LOVES2S2','harry-potter':'HP2000','crepusculo':'VAMPIRO1','barbie-dreamhouse':'DREAMHOUSE5962','noite-das-girls':'NOITE333',terror:'TERROR03','animacoes-assustadoras':'SUSTO22',myscene:'SCENE02'};
-  const NOITE_POSTER='assets/images/01/016-848eb1138e7a.webp';
-  const NOITE_LOCKED_POSTER='assets/images/01/017-38f33fcc25e1.webp';
-  const NOITE_BANNER='assets/images/01/018-110f725c49f0.webp';
+  const DEMO_CODES={'my-little-pony':'PONY55','filmes-de-natal':'NATAL25',barbie:'BARBIEGIRL24',monster:'MONSTER50',winx:'WINX10',moranguinho:'M0RANGUINH055',espias:'TRES3',miraculous:'LADYBUG05',bratz:'BRATZ5X3','hello-kitty':'KITTY02',cinelove:'LOVES2S2','harry-potter':'HP2000','crepusculo':'VAMPIRO1','barbie-dreamhouse':'DREAMHOUSE5962','noite-das-girls':'NOITE333',terror:'TERROR03','animacoes-assustadoras':'SUSTO22',myscene:'SCENE02'};
   const TV_METHOD_ART=['assets/images/01/019-2a17e88cf58f.webp','assets/images/01/020-b9b9361b39e2.webp','assets/images/01/021-9cd1f0987f40.webp'];
   const franchises=[
-    {id:'barbie',name:'Barbie',art:'assets/images/01/004-59ea7cf7aeb1.webp',price:'R$ 6,90',checkout:'https://pay.lowify.com.br/checkout?product_id=7ZoQEO',color:'#f279b5',description:'Filmes da Barbie, aventuras inesquecíveis e jogos clássicos.',features:['+45 filmes','Dublado em português','+35 jogos','Livros de colorir']},
-    {id:'filmes-de-natal',name:'Filmes de Natal das Girls',art:'assets/images/filmes-de-natal.webp',price:'R$ 9,90',checkout:'https://pay.lowify.com.br/checkout?product_id=6i1Tqp',color:'#d04a73',description:'Uma maratona natalina cheia de magia, romance e nostalgia com 13 filmes para entrar no clima do Natal.',features:['Clássicos de Natal','Romances de Natal','Dublados em português','E muita magia!']},
+    {id:'barbie',name:'Barbie',art:'assets/images/01/004-59ea7cf7aeb1.webp',price:'R$ 6,90',checkout:'https://pay.lowify.com.br/checkout?product_id=7ZoQEO',color:'#f279b5',description:'Filmes da Barbie, aventuras inesquecíveis e jogos clássicos.',features:['+45 filmes','Dublado em português','25 jogos','Livros de colorir']},
+    {id:'filmes-de-natal',name:'Filmes de Natal das Girls',art:'assets/images/filmes-de-natal.webp',price:'R$ 9,90',checkout:'https://pay.lowify.com.br/checkout?product_id=6i1Tqp',color:'#d04a73',description:'Escolha entre 13 filmes de Natal, de Esqueceram de Mim e O Grinch a romances como Amor com Data Marcada. Prepare a pipoca e aproveite a maratona!',features:['13 filmes de Natal','Clássicos e comédias em família','Romances e animações','Dublado em português']},
     {id:'cinelove',name:'CineLove',art:'assets/images/01/022-dd4cf549cac2.webp',banner:'assets/images/01/023-8456b6ad8524.webp',price:'R$ 9,90',checkout:'https://pay.lowify.com.br/checkout.php?product_id=zSEk7F',color:'#c87ad4',description:'+50 filmes de romance para você chorar de se acabar, ter um novo crush e criar altas expectativas nos seus relacionamentos.',features:['Dublado em português','Romances clássicos','Romances atuais']},
 
-    {id:'noite-das-girls',name:'Noite das Girls',art:NOITE_POSTER,banner:NOITE_LOCKED_POSTER,price:'R$ 15,90',checkout:'https://pay.lowify.com.br/checkout?product_id=qbonIY',color:'#963b9e',description:'Feito para Girls nada básicas: Harry Potter, Filmes de Terror, Crepúsculo e Animações Assustadoras. Todos os pacotes mais diferentões em um só!',features:['Harry Potter','Filmes de Terror','Crepúsculo','Animações Assustadoras','Pagamento único']},
     {id:'monster',name:'Monster High',art:'assets/images/01/024-a4abe63575cb.webp',banner:'assets/images/01/025-852fa3751393.webp',price:'R$ 6,90',checkout:'https://pay.lowify.com.br/checkout?product_id=bloEBS',color:'#bc86db',description:'Filmes, especiais e episódios do universo Monster High.',features:['Filmes completos','Especiais','Acesso no navegador']},
     {id:'winx',name:'Clube das Winx',art:'assets/images/01/006-43a83b6daa77.webp',price:'R$ 6,90',checkout:'https://pay.lowify.com.br/checkout?product_id=v00kB1',color:'#ad80e3',description:'As aventuras mágicas das fadas de Alfea.',features:['Temporadas','Episódios','Acesso no navegador']},
     {id:'moranguinho',name:'Moranguinho',art:'assets/images/01/026-18c560e7910d.webp',price:'R$ 6,90',checkout:'https://pay.lowify.com.br/checkout?product_id=dH3uEo',color:'#fa8cb7',description:'Histórias doces, música e amizade.',features:['Desenhos clássicos','Episódios','Acesso no navegador']},
@@ -25,13 +21,14 @@
     {id:'espias',name:'Três Espiãs Demais',art:'assets/images/01/028-15667fda89bd.webp',price:'R$ 6,90',checkout:'https://pay.lowify.com.br/checkout?product_id=zVcWH6',color:'#e080b4',description:'Missões e aventuras das agentes mais estilosas.',features:['Temporadas','Episódios','Acesso no navegador']},
     {id:'miraculous',name:'Miraculous',art:'assets/images/01/029-a41af3f2210f.webp',price:'R$ 6,90',checkout:'https://pay.lowify.com.br/checkout?product_id=QeihRQ',color:'#7f9de9',description:'As aventuras de Ladybug e Cat Noir.',features:['Temporadas','Especiais','Acesso no navegador']},
     {id:'myscene',name:'My Scene',art:'assets/images/03/171-998cbfdd32e6.webp',price:'R$ 5,90',checkout:'https://pay.lowify.com.br/checkout?product_id=jEm57X',color:'#8a8bd2',description:'Volte aos anos 2000 com Barbie, Chelsea, Madison, Nolee e Delancey em aventuras de amizade, moda, música e muito estilo!',features:['3 Filmes de my scene','Dublado','Livros de colorir']},
+    {id:'my-little-pony',name:'My Little Pony',art:'assets/images/my-little-pony.webp',color:'#8645ba',description:'Geração 4 · Acompanhe Twilight Sparkle e suas amigas nas aventuras de A Amizade É Mágica.',features:['Geração 4','Temporada 1 · 26 episódios','Temporada 2 · 26 episódios','Filmes em breve'],codeOnly:true},
     {id:'bratz',name:'Bratz',art:'assets/images/01/030-5cf627cb8cb3.webp',price:'Em breve',color:'#e49bc8',description:'Clássicos das Bratz e a nova série Alwayz Bratz.',features:['Séries','Conteúdos oficiais','Acesso no navegador']},
     {id:'hello-kitty',name:'Hello Kitty',art:'assets/images/01/010-cb7ac785450b.webp',banner:'assets/images/01/010-cb7ac785450b.webp',price:'R$ 6,90',checkout:'https://pay.lowify.com.br/checkout?product_id=XhdsJw',color:'#f6a8d8',description:'Hello Kitty & Friends — Supercute Adventures em português, no canal oficial.',features:['Série completa','Livros de colorir','Dublado em português','Alta qualidade']}
   ,
-    {id:'crepusculo', name:'Saga Crepúsculo', art:'assets/images/01/014-c426a876580f.webp', price:'R$ 6,90', color:'#292e57', description:'Histórias de romance e fantasia da Saga Crepúsculo.', features:['Saga Completa','Dublado em português','Box de Livros']},
+    {id:'crepusculo', checkout:'https://pay.lowify.com.br/checkout?product_id=Wblz9V', name:'Saga Crepúsculo', art:'assets/images/01/014-c426a876580f.webp', price:'R$ 6,90', color:'#292e57', description:'Histórias de romance e fantasia da Saga Crepúsculo.', features:['Saga Completa','Dublado em português','Box de Livros']},
     {id:'harry-potter', name:'Saga Harry Potter', art:'assets/images/01/015-a6671925ef2c.webp', price:'R$ 9,90', checkout:'https://pay.lowify.com.br/checkout?product_id=XB5Js6', color:'#232a45', description:'Acompanhe as aventuras e a magia da Saga Harry Potter.', features:['Saga completa','Box de livros','Dublado em português','Livros de colorir']},
     {id:'animacoes-assustadoras', name:'Animações Assustadoras', art:'assets/images/01/013-b73f82637890.webp', price:'R$ 6,90', checkout:'https://pay.lowify.com.br/checkout?product_id=97aH31', color:'#77418a', description:'Animações com mistério, sustos e diversão.', features:['Coraline','Scooby-Doo','O Estranho Mundo de Jack','E muito mais!']},
-    {id:'terror', name:'Filmes de Terror', art:'assets/images/01/012-49a77672a207.webp', price:'R$ 9,90', color:'#361b35', description:'Uma seleção de filmes de terror para quem gosta de suspense e sustos.', features:['Clássicos do terror','Filmes novos','Dublado em português']}
+    {id:'terror', checkout:'https://pay.lowify.com.br/checkout?product_id=geEKcD', name:'Filmes de Terror', art:'assets/images/01/012-49a77672a207.webp', price:'R$ 9,90', color:'#361b35', description:'Uma seleção de filmes de terror para quem gosta de suspense e sustos.', features:['Clássicos do terror','Filmes novos','Dublado em português']}
   ];
   const trending=[
     {name:'Legalmente Loira',cover:'assets/images/01/031-112733c677dc.webp'},
@@ -61,7 +58,7 @@
     return merged;
   }
   function saveAccess(){try{localStorage.setItem(STORE_ACCESS,JSON.stringify(access))}catch{}}
-  function saveFav(){try{localStorage.setItem(STORE_FAV,JSON.stringify(favoriteList))}catch{}}
+
   function I(id,cls=''){return `<svg class="icon ${cls}" aria-hidden="true"><use href="#i-${id}"/></svg>`}
   function solidGroupIcon(cls=''){return `<svg class="fill-icon ${cls}" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-8 0a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-3.05 0-6 1.53-6 4.1V20h12v-2.9C14 14.53 11.05 13 8 13Zm8 0c-.72 0-1.4.08-2.03.24 1.23.88 2.03 2.15 2.03 3.86V20h6v-2c0-2.76-3-5-6-5Z"/></svg>`}
   function solidTvIcon(cls=''){return `<svg class="fill-icon ${cls}" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2.75a.75.75 0 0 1 1.06 0L12 6.19l3.44-3.44a.75.75 0 1 1 1.06 1.06L13.06 7.25H17.5A3.5 3.5 0 0 1 21 10.75v6A3.5 3.5 0 0 1 17.5 20.25h-11A3.5 3.5 0 0 1 3 16.75v-6a3.5 3.5 0 0 1 3.5-3.5h4.44L7.5 3.81a.75.75 0 0 1 0-1.06ZM6.5 9.25a1.5 1.5 0 0 0-1.5 1.5v6a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5v-6a1.5 1.5 0 0 0-1.5-1.5h-11Z"/></svg>`}
@@ -75,7 +72,7 @@
     if(!/^R\$/.test(f.price)) return `<strong>${safe(f.price)}</strong>`;
     return `<span class="cdg-price-comparison"><span class="cdg-price-after"><strong>${safe(f.price)}</strong></span></span>`;
   }
-  function cards(list){return `<div class="universe-grid">${list.map(f=>{const locked=!unlocked(f.id);return `<button class="universe-card ${locked?'is-locked':'is-unlocked'}" data-action="franchise" data-id="${safe(f.id)}" aria-label="${safe(f.name)}: ${locked?'bloqueado':'liberado'}"><div class="universe-media"><img loading="lazy" src="${f.art}" alt="Capa ${safe(f.name)}">${f.id==='cinelove'?`<span class="cdg-package-new">Novo</span>`:''}${locked?`<div class="card-lock-overlay"><div class="card-lock-badge">${solidLock()}<span>Bloqueado</span></div></div>`:''}</div><div class="cdg-package-name">${locked?solidLock('small-lock'):''}<span>${safe(f.name)}</span></div>${f.id!=='bratz'?`<div class="cdg-card-price">${promoPrice(f)}</div>`:''}</button>`}).join('')}</div>`}
+  function cards(list){return `<div class="universe-grid">${list.map(f=>{const locked=!unlocked(f.id);return `<button class="universe-card ${locked?'is-locked':'is-unlocked'}" data-action="franchise" data-id="${safe(f.id)}" aria-label="${safe(f.name)}: ${locked?'bloqueado':'liberado'}"><div class="universe-media"><img loading="lazy" src="${f.art}" alt="Capa ${safe(f.name)}">${f.id==='cinelove'?`<span class="cdg-package-new">Novo</span>`:''}${locked?`<div class="card-lock-overlay"><div class="card-lock-badge">${solidLock()}<span>Bloqueado</span></div></div>`:''}</div><div class="cdg-package-name">${locked?solidLock('small-lock'):''}<span>${safe(f.name)}</span></div></button>`}).join('')}</div>`}
   function block(title,sub=''){return `<h1 class="page-title">${title}</h1>${sub?`<p class="page-subtitle">${sub}</p>`:''}<div class="title-underline"></div>`}
   function title(text,target=''){return `<div class="section-heading"><h2>${text}</h2>${target?`<button class="view-all" data-action="nav" data-view="${target}">Ver todos ${I('chevron','sm')}</button>`:''}</div>`}
   function homepage(){return `<div class="search-wrap">${I('search')}<input id="search" type="search" placeholder="Buscar filmes, séries e desenhos..." autocomplete="off" value="${safe(search)}" aria-label="Buscar pacote ou conteúdo"></div>
@@ -83,11 +80,10 @@
     ${search.trim()?searchResults():selectedTab==='Minha Lista'?favoritesPage():selectedTab==='Filmes'||selectedTab==='Séries'?browseFiltered():defaultHome()}`}
   // Hero construído com HTML de verdade: imagens são somente artes, não screenshots do banner.
   const heroSlides=[
-    {id:'black-friday',heading:'Natal das Girls',subtitle:'',picture:'assets/images/natal-das-girls-banner.webp',theme:'black-friday',label:'Garantir acesso'},
+    {id:'black-friday',heading:'Natal das Girls',subtitle:'',picture:'assets/images/natal-das-girls-desktop.webp',theme:'black-friday',label:'Garantir acesso'},
     {id:'disney',heading:'Disney',subtitle:'',description:'Todas as animações da Disney, desde às clássicas até as mais atuais reunidas em um só lugar em alta qualidade para você maratonar!',year:'Animações',rating:'',duration:'Clássicos e atuais',picture:'assets/images/02/093-59b7538c78c7.webp',theme:'disney',label:'Garantir Acesso'},
     {id:'cinelove',heading:'CineLove',subtitle:'',description:'+50 filmes de romance para você chorar de se acabar, ter um novo crush e criar altas expectativas nos seus relacionamentos.',year:'+50 filmes',rating:'Dublado',duration:'Clássicos e Novos',picture:'assets/images/01/003-9e7b62634c09.webp',theme:'cinelove',label:'Garantir Acesso'},
     {id:'moranguinho',heading:'Moranguinho',subtitle:'',description:'Se aventure no mundo açucarado e rosa da Moranguinho com todos os episódios da série clássica até a mais atual e com filmes completos!',year:'Séries',rating:'',duration:'Filmes completos',picture:'assets/images/02/092-dfca1f9f725b.webp',theme:'moranguinho',label:'Garantir Acesso'},
-    {id:'noite-das-girls',heading:'Noite das Girls',subtitle:'',description:'Feito para Girls nada básicas: Harry Potter, Filmes de Terror, Crepúsculo e Animações Assustadoras. Todos os pacotes mais diferentões em um só!',year:'Combo especial',rating:'',duration:'4 pacotes',picture:NOITE_BANNER,theme:'noite',label:'Garantir acesso'},
     {id:'barbie',heading:'Barbie',subtitle:'Live Action',description:'Barbie sai de Barbie Land e descobre um novo mundo, cheio de desafios, diversão e autodescoberta.',year:'2023',rating:'12',duration:'1h 54min',picture:'assets/images/02/090-d358ad1ce9af.webp',theme:'barbie',label:'Assistir agora'},
     {id:'monster',heading:'Monster',subtitle:'High',description:'Entre no universo das monstrinhas! Filmes, especiais e muitas aventuras.',year:'Filmes',rating:'',duration:'Especiais',picture:'assets/images/01/005-7a6a17c8280b.webp',theme:'monster',label:'Explorar universo'},
     {id:'winx',heading:'Clube das',subtitle:'Winx',description:'O poder da amizade e da magia em aventuras inesquecíveis.',year:'Séries',rating:'',duration:'Temporadas',picture:'assets/images/02/091-70cc1f93aef4.webp',theme:'winx',label:'Explorar universo'}
@@ -96,26 +92,28 @@
   function heroMarkup(isBarbieCatalog=false,forcedSlideId=null){
     const slide=forcedSlideId ? heroSlides.find(item=>item.id===forcedSlideId) : (isBarbieCatalog ? heroSlides.find(item=>item.id==='barbie') : homeHeroSlides[heroIndex]);
     const currentIndex=isBarbieCatalog ? heroSlides.findIndex(item=>item.id==='barbie') : heroIndex;
-    const kind=slide.id==='cinelove'?'Filmes':slide.id==='noite-das-girls'?'Promoção especial':slide.id==='barbie'?'Filme':['moranguinho','disney'].includes(slide.id)?'Pacote':slide.id==='winx'?'Série':'Pacote';
+    const kind=slide.id==='cinelove'?'Filmes':slide.id==='barbie'?'Filme':['moranguinho','disney'].includes(slide.id)?'Pacote':slide.id==='winx'?'Série':'Pacote';
     const fullTitle=[slide.heading,slide.subtitle].filter(Boolean).join(' ');
     const arrows=(isBarbieCatalog||forcedSlideId)?'':`<div class="home-carousel-arrows" role="group" aria-label="Navegar pelos destaques">
         <button type="button" class="banner-arrow banner-arrow-prev" data-action="hero-prev" aria-label="Destaque anterior">${I('chevron','sm')}</button>
         <button type="button" class="banner-arrow banner-arrow-next" data-action="hero-next" aria-label="Próximo destaque">${I('chevron','sm')}</button>
       </div>`;
-    if(slide.id==='black-friday')return `<section class="cdg-blackfriday-banner" aria-label="Natal das Girls — todos os pacotes por R$19,90"><img src="${slide.picture}" alt="Natal das Girls: todos os pacotes por R$19,90 — garanta agora" fetchpriority="high" decoding="async"><a class="cdg-blackfriday-full-link" href="https://pay.lowify.com.br/checkout?product_id=3czYuN" target="_blank" rel="noopener noreferrer" aria-label="Garantir acesso ao Natal das Girls — abrir pagamento"></a>${arrows}<div class="cdg-hero-dots" role="group" aria-label="Escolher banner">${homeHeroSlides.map((item,i)=>`<button type="button" class="hero-dot ${i===currentIndex?'active':''}" data-action="hero-slide" data-slide="${i}" aria-label="Ver banner ${i+1}"></button>`).join('')}</div></section>`;
+    if(slide.id==='black-friday')return `<section class="cdg-blackfriday-banner" aria-label="Natal das Girls — todos os pacotes por R$19,90"><picture><source media="(max-width: 650px)" srcset="assets/images/natal-das-girls-mobile.webp" width="1080" height="864"><img width="2000" height="700" src="${slide.picture}" alt="Natal das Girls: todos os pacotes por R$19,90 — garanta agora" fetchpriority="high" decoding="async"></picture><a class="cdg-blackfriday-full-link" href="https://pay.lowify.com.br/checkout?product_id=3czYuN" target="_blank" rel="noopener noreferrer" aria-label="Garantir acesso ao Natal das Girls — abrir pagamento"></a>${arrows}<div class="cdg-hero-dots" role="group" aria-label="Escolher banner">${homeHeroSlides.map((item,i)=>`<button type="button" class="hero-dot ${i===currentIndex?'active':''}" data-action="hero-slide" data-slide="${i}" aria-label="Ver banner ${i+1}"></button>`).join('')}</div></section>`;
     const dots=(isBarbieCatalog||forcedSlideId)?'':`<div class="hero-dots" role="group" aria-label="Escolher destaque">${homeHeroSlides.map((item,i)=>`<button type="button" class="hero-dot ${i===currentIndex?'active':''}" data-action="hero-slide" data-slide="${i}" aria-label="Ver destaque ${i+1}: ${safe(item.heading+' '+item.subtitle)}" aria-pressed="${i===currentIndex}"></button>`).join('')}</div>`;
     const cine=slide.id==='cinelove';
-    const photo=['moranguinho','disney'].includes(slide.id)?`<img class="feature-full-photo" src="${slide.picture}" alt="Banner ${safe(fullTitle)}" loading="eager" fetchpriority="high" decoding="async"><div class="feature-full-wash" aria-hidden="true"></div>`:slide.id==='noite-das-girls'?`<img class="night-hero-photo" src="${slide.picture}" alt="Noite das Girls: Harry Potter, terror, romance e animações" loading="eager" fetchpriority="high" decoding="async"><div class="night-hero-wash"></div>`:
+    const photo=['moranguinho','disney'].includes(slide.id)?`<img class="feature-full-photo" src="${slide.picture}" alt="Banner ${safe(fullTitle)}" loading="eager" fetchpriority="high" decoding="async"><div class="feature-full-wash" aria-hidden="true"></div>`:
                     cine?`<img class="cinelove-photo" src="${slide.picture}" alt="Arte de CineLove" loading="eager" fetchpriority="high" decoding="async"><div class="cinelove-wash" aria-hidden="true"></div>`
                     :`<img class="${slide.id==='barbie'?'hero-art':'hero-art hero-art-cover'}" src="${slide.picture}" alt="Arte de ${safe(fullTitle)}" loading="eager" fetchpriority="high" decoding="async">`;
     const checkoutSlide=['disney','moranguinho'].includes(slide.id)?el(slide.id):null;
-    const cta=checkoutSlide?`<a class="home-hero-cta" href="${safe(checkoutSlide.checkout)}" target="_blank" rel="noopener noreferrer">${I('play','sm')} Garantir acesso</a>`:`<button class="home-hero-cta" type="button" data-action="franchise" data-id="${slide.id}">${I('play','sm')} Garantir acesso</button>`;
+    const cta=slide.id==='disney'&&unlocked('disney')
+      ?`<button type="button" class="home-hero-cta" data-action="franchise" data-id="disney">${I('send','sm')} Acessar pacote</button>`
+      :checkoutSlide?`<a class="home-hero-cta" href="${safe(checkoutSlide.checkout)}" target="_blank" rel="noopener noreferrer">${I('play','sm')} Garantir acesso</a>`:`<button class="home-hero-cta" type="button" data-action="franchise" data-id="${slide.id}">${I('play','sm')} Garantir acesso</button>`;
     return `<section class="hero hero-${slide.theme} home-uniform-hero" aria-roledescription="slide" aria-label="Destaque ${safe(fullTitle)}">
       ${photo}
       <div class="hero-content home-hero-content">
         <span class="hero-type">${kind}</span>
         <h2 class="home-hero-title${cine?' cinelove-wordmark':''}">${safe(fullTitle)}</h2>
-        <p class="home-hero-description">${slide.id==='noite-das-girls'?'Feito para Girls nada básicas: Harry Potter, Filmes de Terror, Crepúsculo e Animações Assustadoras. <strong class="night-bottom-line">Todos os pacotes mais diferentões em um só!</strong>':safe(slide.description)}</p>
+        <p class="home-hero-description">${safe(slide.description)}</p>
         <div class="home-hero-actions">${cta}${arrows}</div>
       </div>${dots}
     </section>`;
@@ -156,21 +154,21 @@
     ${homeShelf('em-alta','Em Alta no Cinema das Girls',featuredPackagesMarkup())}
     <div class="promo promo-clube"><div class="promo-icon">${solidGroupIcon()}</div><div class="promo-content promo-copy"><h3>Faça PARTE do Clube das Girls!</h3><p>É por lá que compartilhamos avisos importantes, realizamos sorteios e oferecemos brindes para vocês.</p></div><a class="primary small" href="https://chat.whatsapp.com/KbXl2Ljvhdb4NPAMPjZdh0" target="_blank" rel="noopener noreferrer">${I('whatsapp','sm')} Entrar no grupo ${I('chevron','sm')}</a></div>${communityPanel()}` }
   function featuredPackagesMarkup(){
-    const ids=['barbie','harry-potter','cinelove','monster','terror','noite-das-girls','crepusculo','winx','moranguinho','miraculous','espias','animacoes-assustadoras'];
+    const ids=['barbie','harry-potter','cinelove','monster','terror','crepusculo','winx','moranguinho','miraculous','espias','animacoes-assustadoras'];
     return cards(ids.map(id=>franchises.find(f=>f.id===id)).filter(Boolean));
   }
   function trendingMarkup(){return `<div class="trending">${trending.map(x=>`<button class="movie-tile" data-action="unavailable" data-title="${safe(x.name)}" aria-label="${safe(x.name)}"><img loading="lazy" src="${x.cover}" alt="${safe(x.name)}"></button>`).join('')}</div>`}
   function fold(text){return String(text||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
   function searchableContent(){
-    const items=[];
-    BARBIE_FILMS.forEach((m,index)=>items.push({title:m.title,packageId:'barbie',kind:'Filme',cover:m.cover,action:'barbie-movie',index}));
-    items.push({title:'Barbie – Live Action (2023)',packageId:'barbie',kind:'Filme',cover:el('barbie').art,action:'play'});
-    DREAMHOUSE_SEASONS.forEach((m,index)=>items.push({title:'Barbie Dreamhouse '+m.name,packageId:'barbie',kind:'Série',cover:m.cover,action:'dreamhouse-search',index}));
-    CINELOVE_FILMS.forEach((m,index)=>items.push({title:m.title,packageId:'cinelove',kind:'Filme',cover:m.cover,action:'cinelove-movie',index}));
-    CHRISTMAS_FILMS.forEach((m,index)=>items.push({title:m.title,packageId:'filmes-de-natal',kind:'Filme',cover:m.cover,action:'christmas-film',index}));
-    HARRY_POTTER_MOVIES.forEach((m,index)=>items.push({title:m.title,packageId:'harry-potter',kind:'Filme',cover:m.cover,action:'harry-potter-catalog-film',index}));
-    TERROR_ALL_FILMS.forEach((m,index)=>{if(!m.comingSoon&&m.embed)items.push({title:m.title,packageId:'terror',kind:'Filme',cover:m.cover,action:'terror-catalog-film',index});});
-    contentMH.forEach((m,index)=>items.push({title:'Monster High: '+m.name,packageId:'monster',kind:'Filme',cover:m.image,action:'package-content',index}));
+    const items=[...titles.values()];
+
+
+    DREAMHOUSE_SEASONS.forEach((m,index)=>items.push({title:'Barbie Dreamhouse '+m.name,packageId:seriesOffers.life.id,kind:'Série',cover:m.cover,action:'dreamhouse-search',index}));
+
+
+
+
+
     Object.entries(SERIES).forEach(([packageId,series])=>series.seasons.forEach((season,seasonIndex)=>season.items.forEach((ep,episodeIndex)=>{
       items.push({title:ep.title,packageId,kind:ep.kind==='youtube'?'Episódio':'Conteúdo',cover:el(packageId).art,action:'series-search',seasonIndex,episodeIndex,seasonName:season.name});
     })));
@@ -178,8 +176,8 @@
   }
   function contentMatches(query){const q=fold(query.trim());return q?searchableContent().filter(x=>fold(x.title+' '+el(x.packageId).name+' '+(x.seasonName||'')).includes(q)):[]}
   function searchContentCards(items){return `<div class="search-results-grid">${items.map(item=>{
-    const open=unlocked(item.packageId), f=el(item.packageId);
-    return `<button class="search-result-card ${open?'is-available':'is-restricted'}" data-action="search-content" data-package="${safe(item.packageId)}" data-kind="${safe(item.action)}" ${Number.isInteger(item.index)?`data-index="${item.index}"`:''} ${Number.isInteger(item.seasonIndex)?`data-season-index="${item.seasonIndex}" data-episode-index="${item.episodeIndex}"`:''} aria-label="${safe(item.title)} — ${open?'liberado':'bloqueado'}, pacote ${safe(f.name)}"><span class="search-result-poster"><img loading="lazy" ${HP_POSTER_FALLBACKS[item.cover]?'referrerpolicy="no-referrer"':''} src="${item.cover}" alt="Capa de ${safe(item.title)}">${open?'':`<span class="search-result-lock">${solidLock()}</span>`}</span><span class="search-result-copy"><strong>${safe(item.title)}</strong><small>${safe(f.name)} · ${safe(item.kind)}</small><span class="search-result-state ${open?'available':'restricted'}">${open?`${I('check','sm')} Liberado`:`${solidLock()} Bloqueado`}</span></span></button>`}).join('')}</div>`}
+    const open=item.id?canWatch(item):unlocked(item.packageId), f=el(item.packageId);
+    return `<button class="search-result-card ${open?'is-available':'is-restricted'}" data-action="${item.id?'open-title':'search-content'}" data-title-id="${safe(item.id||'')}" data-package="${safe(item.packageId)}" data-kind="${safe(item.action||'series')}" ${Number.isInteger(item.index)?`data-index="${item.index}"`:''} ${Number.isInteger(item.seasonIndex)?`data-season-index="${item.seasonIndex}" data-episode-index="${item.episodeIndex}"`:''} aria-label="${safe(item.title)} — ${open?'liberado':'bloqueado'}, pacote ${safe(f.name)}"><span class="search-result-poster"><img loading="lazy" ${HP_POSTER_FALLBACKS[item.cover]?'referrerpolicy="no-referrer"':''} src="${item.cover}" alt="Capa de ${safe(item.title)}">${open?'':`<span class="search-result-lock">${solidLock()}</span>`}</span><span class="search-result-copy"><strong>${safe(item.title)}</strong><small>${safe(f.name)} · ${safe(item.packageId==='my-little-pony'&&item.seasonName?item.seasonName:item.kind)}</small><span class="search-result-state ${open?'available':'restricted'}">${open?`${I('check','sm')} Liberado`:`${solidLock()} Bloqueado`}</span></span></button>`}).join('')}</div>`}
   function searchResults(){
     const query=search.trim(), q=fold(query);
     const foundPackages=franchises.filter(f=>[f.name,f.description,...f.features].some(text=>fold(text).includes(q)));
@@ -191,7 +189,7 @@
       ${(!foundContent.length&&!foundPackages.length)?'<div class="empty-state">Nenhum conteúdo encontrado. Experimente outro título.</div>':''}
     </section>`;
   }
-  function browseFiltered(){let list=selectedTab==='Filmes'?franchises:franchises.filter(f=>['winx','moranguinho','espias','miraculous','monster','barbie'].includes(f.id));return `${title(selectedTab+' e desenhos')}<div class="${selectedTab==='Filmes'?'cdg-home-six-film-grid':'cdg-home-other-grid'}">${cards(list)}</div>${title('Conteúdos em destaque')}${trendingMarkup()}`}
+  function browseFiltered(){let list=selectedTab==='Filmes'?franchises.filter(f=>!f.seriesKey&&f.id!=='my-little-pony'):franchises.filter(f=>f.seriesKey||f.id==='my-little-pony'||['winx','moranguinho','espias','miraculous','monster','barbie'].includes(f.id));return `${title(selectedTab+' e desenhos')}<div class="${selectedTab==='Filmes'?'cdg-home-six-film-grid':'cdg-home-other-grid'}">${cards(list)}</div>${title('Conteúdos em destaque')}${trendingMarkup()}`}
   function explorePage(){
     const query=search.trim(), normalized=fold(query);
     const matches=query?franchises.filter(f=>[f.name,f.description,...f.features].some(t=>fold(t).includes(normalized))):franchises;
@@ -207,13 +205,14 @@
   }
   function libraryPage(){const list=franchises.filter(f=>unlocked(f.id)),locked=franchises.filter(f=>!unlocked(f.id));return `<div class="page-wrap library-page">${block('Minha biblioteca','Aqui você encontra os pacotes que desbloqueou neste navegador.')}${title('Pacotes liberados')}${list.length?cards(list):`<div class="empty-state">Você ainda não desbloqueou pacotes.</div>`}${title('Ainda bloqueados')}${locked.length?cards(locked):`<div class="empty-state">Todos os pacotes estão liberados!</div>`}<div class="section-panel" style="margin-top:28px"><h3 class="panel-mini-title" style="margin-top:0">Como a liberação funciona</h3><div class="list-row"><span class="left">${I('film')} 1. Escolha o pacote</span></div><div class="list-row"><span class="left">${I('bag')} 2. Faça o pagamento</span></div><div class="list-row"><span class="left">${I('check')} 3. Insira seu código</span></div><div class="list-row"><span class="left">${I('infinity')} 4. O acesso fica salvo no navegador</span></div><button class="secondary" style="margin-top:17px" data-action="nav" data-view="redeem">${I('unlock','sm')} Inserir código</button></div></div>`}
   // Never render a playable catalog or its titles when the selected franchise is locked.
-  function franchisePage(){const f=el(active);return f.id==='bratz'&&!unlocked(f.id)?lockedFranchise(f)+`<div class="cdg-bratz-playlist-preview">${dreamhouseStyleSeriesBrowser(f)}</div>`:unlocked(f.id)?releasedFranchise(f):lockedFranchise(f)}
+  function franchisePage(){const f=el(active);
+    if(f.seriesKey)return `<div class="franchise-page">${barbieSeriesCatalog(f.seriesKey)}</div>`;
+    return f.id==='bratz'&&!unlocked(f.id)?lockedFranchise(f)+`<div class="cdg-bratz-playlist-preview">${dreamhouseStyleSeriesBrowser(f)}</div>`:unlocked(f.id)?releasedFranchise(f):lockedFranchise(f)}
   function franchiseTop(f){return `<div class="franchise-topline"><button data-action="nav" data-view="explore" aria-label="Voltar aos universos">${I('back')}</button>${['barbie','cinelove'].includes(f.id)?'':`<h1>${safe(f.name)}</h1>`}<span></span></div>`}
   const TERROR_SUBSTANCE_BANNER='assets/images/02/094-33ac674a48da.webp';
   const TERROR_SUBSTANCE_POSTER='assets/images/02/095-78eb21d76b4d.webp';
   function franchiseHero(f,unlockedView=false){
-    // Noite das Girls: reutiliza integralmente o banner cinematográfico de Crepúsculo, com imagem, texto, tags e botão.
-    if(f.id==='noite-das-girls'&&unlockedView)return franchiseHero(el('crepusculo'),true);
+    if(f.id==='my-little-pony')return '';
     if(f.id==='moranguinho'&&unlockedView)return heroMarkup(false,'moranguinho');
     if(f.id==='filmes-de-natal'&&unlockedView)return `<section class="cdg-christmas-hero"><img src="${f.art}" alt="Filmes de Natal das Girls"><div><span>ESPECIAL DE NATAL</span><h2>Filmes de Natal das Girls</h2><p>13 filmes para sua maratona natalina</p></div></section>`;
     if(f.id==='cinelove'&&unlockedView)return `<section class="catalog-hero cinelove-catalog-hero" aria-label="CineLove"><img src="${f.banner}" alt="Banner de ${safe(f.name)}"><div class="cinelove-catalog-text"><h2>CineLove</h2><p>${safe(f.description)}</p></div></section>`;
@@ -278,7 +277,6 @@
   const lockedDescriptions={
     "barbie": "Mergulhe de volta no mundo cor-de-rosa da Barbie! Relembre aventuras inesquecíveis, escolha seu filme favorito e divirta-se com jogos e atividades cheios de nostalgia.",
     "cinelove": "Para quem ama um romance de tirar o fôlego! Entre encontros inesperados, grandes paixões e histórias que fazem suspirar, encontre o filme perfeito para sua próxima maratona.",
-    "noite-das-girls": "Prepare a pipoca e escolha o clima da noite! Magia com Harry Potter, romance com Crepúsculo, sustos com filmes de terror e animações assustadoras em um pacote especial.",
     "monster": "As monstrinhas mais estilosas estão te esperando! Reencontre Draculaura, Frankie e suas amigas em filmes, séries e aventuras de arrepiar pelos corredores de Monster High.",
     "winx": "Entre no universo encantado de Alfea! Viva as transformações, os desafios e as amizades de Bloom, Stella e todas as Winx em uma maratona cheia de magia.",
     "moranguinho": "Uma dose de nostalgia com gostinho de morango! Relembre a Moranguinho Clássica, explore Aventuras em Tutti Frutti e aproveite histórias doces, filmes e muita amizade.",
@@ -296,7 +294,7 @@
   function lockedFranchise(f){
     const mh=f.id==='monster';
     const comingSoon=f.id==='bratz';
-    const benefitLines=({'disney':['Animações Clássicas','Animações Atuais','Dublado em português','Livros de Colorir'],'miraculous':['7 Temporadas','Filmes e especiais','Dublado','Livros de colorir'],'noite-das-girls':['Harry Potter + Livros','Crepúsculo + Livros','Filmes de Terror','Animações Assustadoras'],crepusculo:['Saga Completa','Dublado em português','Box de Livros'],'harry-potter':['Saga completa','Box de livros','Dublado em português','Livros de colorir'],'animacoes-assustadoras':['Coraline','Scooby-Doo','O Estranho Mundo de Jack','E muito mais!'],myscene:['3 Filmes de my scene','Dublado','Livros de colorir'],terror:['Clássicos do terror','Filmes novos','Dublado em português']}[f.id]) || (f.id==='cinelove'?['Dublado em português','Romances clássicos','Romances atuais']:f.id==='hello-kitty'?['Série completa','Livros de colorir','Dublado em português','Alta qualidade']:f.id==='bratz'?['Séries e animações','Histórias e aventuras','Conteúdo do canal oficial','Acesso pelo navegador']:mh?['Filmes completos','Todas as temporadas','Todas as gerações','Especiais e live actions']:f.id==='barbie'?['+45 filmes','Dublado em português','+35 jogos','Livros de colorir']:f.id==='winx'?['8 Temporadas','Filmes completos','Spin-offs','Livros de colorir']:f.id==='moranguinho'?['Temporadas antigas','Filmes','Especiais','Livros de colorir']:f.id==='espias'?['Temporadas completas','Filmes','Especiais','Livros de colorir']:['Aventuras completas','Episódios e temporadas','Ladybug e Cat Noir','Especiais do pacote']);
+    const benefitLines=({'disney':['Animações Clássicas','Animações Atuais','Dublado em português','Livros de Colorir'],'miraculous':['7 Temporadas','Filmes e especiais','Dublado','Livros de colorir'],crepusculo:['Saga Completa','Dublado em português','Box de Livros'],'harry-potter':['Saga completa','Box de livros','Dublado em português','Livros de colorir'],'animacoes-assustadoras':['Coraline','Scooby-Doo','O Estranho Mundo de Jack','E muito mais!'],myscene:['3 Filmes de my scene','Dublado','Livros de colorir'],terror:['Clássicos do terror','Filmes novos','Dublado em português']}[f.id]) || (f.id==='cinelove'?['Dublado em português','Romances clássicos','Romances atuais']:f.id==='hello-kitty'?['Série completa','Livros de colorir','Dublado em português','Alta qualidade']:f.id==='bratz'?['Séries e animações','Histórias e aventuras','Conteúdo do canal oficial','Acesso pelo navegador']:mh?['Filmes completos','Todas as temporadas','Todas as gerações','Especiais e live actions']:f.id==='barbie'?['+45 filmes','Dublado em português','25 jogos','Livros de colorir']:f.id==='winx'?['8 Temporadas','Filmes completos','Spin-offs','Livros de colorir']:f.id==='moranguinho'?['Temporadas antigas','Filmes','Especiais','Livros de colorir']:f.id==='espias'?['Temporadas completas','Filmes','Especiais','Livros de colorir']:f.features);
     return `<div class="unlock-shell">
 <main class="locked-design" aria-label="Pacote bloqueado de ${safe(f.name)}">
  <div class="locked-nav-head"><button type="button" class="locked-back" data-action="nav" data-view="explore" aria-label="Voltar aos pacotes">${lockedPageIcon('back')}</button><span></span><span></span></div>
@@ -305,13 +303,13 @@
   <div class="locked-state ${comingSoon?'locked-state-soon':''}">${lockedPageIcon(comingSoon?'clock':'lock')} <span>${comingSoon?'EM BREVE':'ACESSO AINDA NÃO LIBERADO'}</span></div>
   <h1 class="locked-title">${safe(f.name)}</h1>
   <p class="locked-intro">${safe(lockedDescriptions[f.id]||f.description)}</p>
-  <div class="locked-offer"><div class="locked-offer-top"><span>${comingSoon?'Novidades a caminho':'Seu acesso completo'}</span>${comingSoon?'':'<span class="locked-one-time">Pagamento único</span>'}</div>
+  ${f.codeOnly?'':`<div class="locked-offer"><div class="locked-offer-top"><span>${comingSoon?'Novidades a caminho':'Seu acesso completo'}</span>${comingSoon?'':'<span class="locked-one-time">Pagamento único</span>'}</div>
    <div class="locked-price cdg-locked-price-offer">${promoPrice(f)}</div>
    <ul class="locked-benefits">${benefitLines.map(b=>`<li><span class="locked-check">${lockedPageIcon('check')}</span><span>${safe(b)}</span></li>`).join('')}</ul>
    ${['disney','moranguinho','winx','miraculous'].includes(f.id)?`<div class="cdg-telegram-bullet"><span class="cdg-telegram-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 3.6 2.8 10.8c-1.2.5-1.2 1.1-.2 1.5l4.8 1.5 1.9 5.8c.2.7.4 1 .8 1 .3 0 .5-.1.8-.4l2.7-2.6 4.9 3.6c.9.5 1.5.2 1.7-.9L23 5c.3-1.3-.5-1.9-1.5-1.4ZM8.3 13.4l10.8-7.1-8.4 9.2-.4 3.1-2-5.2Z"/></svg></span><span><strong>Canal no Telegram</strong><small>Conteúdo disponibilizado no Telegram</small></span></div>`:''}
    ${comingSoon?`<div class="locked-cta locked-cta-coming-soon" role="status">Em breve</div>`:f.checkout?`<a class="locked-cta" href="${safe(f.checkout)}" target="_blank" rel="noopener noreferrer">${lockedPageIcon('bag')} Garantir acesso</a>`:`<button type="button" class="locked-cta" data-action="buy" data-id="${safe(f.id)}">${lockedPageIcon('bag')} Garantir acesso</button>`}
    
-  </div>
+  </div>`}
    ${['disney','bratz'].includes(f.id)?'':`  <div class="locked-existing"><div class="locked-existing-copy"><strong>Já comprou esse pacote?</strong><p>Use o código recebido por e-mail para liberar seu acesso.</p></div><form id="redeemForm" class="locked-inline-redeem" autocomplete="off"><label class="locked-inline-label" for="unlockCode">Código de acesso</label><input id="unlockCode" name="unlockCode" class="locked-inline-input" type="text" maxlength="40" value="${safe(redeemPrefill)}" placeholder="Digite seu código" autocapitalize="characters" spellcheck="false" required aria-label="Digite seu código de acesso"><button type="submit" class="locked-code">${lockedPageIcon('unlock')} Desbloquear</button><p class="cdg-code-email-notice" role="note">Você recebe o código de desbloqueio por e-mail, não deixe de verificar a caixa de <strong>Spam!</strong></p></form></div>`}
  </div>
 </main></div>`;
@@ -324,7 +322,76 @@
   const STRAWBERRY_TUTTI_POSTER='assets/images/01/026-18c560e7910d.webp';
   let strawberryClassicOpen=false;
   let strawberryTuttiOpen=false;
+  function ponySeason(number, videos){
+    const name='Temporada '+number;
+    let episodeCount=0;
+    const items=videos.map(([video,si,count=1])=>{
+      const first=episodeCount+1;
+      episodeCount+=count;
+      const title=count===2?'Episódios '+first+' e '+episodeCount:'Episódio '+first;
+      return {title,label:'T'+number+' • '+title,kind:'youtube',video,extraPermissions:';clipboard-write;web-share',
+        embedUrl:'https://www.youtube.com/embed/'+video+'?si='+si,source:'YouTube',details:'Geração 4 · '+name};
+    });
+    return {name,episodeCount,items};
+  }
   const SERIES={
+    'my-little-pony':{
+      title:'My Little Pony: A Amizade É Mágica',
+      description:'Geração 4 · Os episódios 1 e 2 da primeira temporada e os episódios 25 e 26 da segunda estão em vídeos duplos.',
+      seasons:[ponySeason(1,[
+        ['gRFqrG-DGCk','JqRzQpzXLCIBHnlG',2],
+        ['u407og6JZRE','m0-MlvVqPaHn7AQV'],
+        ['CMBtexeTsAI','-o1jAp9NtbgJ0cRe'],
+        ['pEv-HFznjfk','n6nAVZBSyG7tiwwC'],
+        ['IuvAx4Z-wbg','VLQdjYVo1tWzKWvu'],
+        ['_-h7sJWcIlE','0s10wtnddNszcgrn'],
+        ['5WVknX3hIYQ','vVqzP73W_M2IBKk-'],
+        ['8L10oRrST9U','S_yjlDEQnDw19g_y'],
+        ['KopZMczSbE0','TF-hIYEjHUePA66H'],
+        ['QFo4bxz2SE4','Nb4zeSYs2AVrkxql'],
+        ['WOcwjoXa9ec','ymtCKp7dZFEw3QZL'],
+        ['mFXSRVnsZHA','7NnA82h8FvXPzThl'],
+        ['Jr3JGniW9d4','YPf_eFA3bsfiGHnz'],
+        ['OoOLmU9QAFs','oICr_BimNljhaXT5'],
+        ['KC3VgOKcuK8','ckLFDak8ISuN8aPb'],
+        ['uJLaiCQ8XY4','xYpNsSD6U65SPVxI'],
+        ['9khPnT4YFrY','32H9B-ey3RLMImr1'],
+        ['t4sMzCibf6s','WkiyzBLhe0UONKyD'],
+        ['iOdhLrVyoUY','gJ2BYAJsgjCyctPB'],
+        ['s42w2Tqgqpw','XNF4y6E9dK8Kq2ER'],
+        ['Xdqg_uvAkX8','CIFjpd4f_zEceA9P'],
+        ['Wa-24R7ZP4g','XOKLzxVSxFAx8dXT'],
+        ['Yhsw4w_t9Lk','f5qbBko_TA96_ara'],
+        ['TuNufT30dho','X83Rzx1oe28QM_OZ'],
+        ['jtgRTYrweUw','xS0P3_xCbYIqRYXi']
+      ]),ponySeason(2,[
+        ['8qaIxKFpKVs','yMUk7ZiweyUwLXWz'],
+        ['Aod_ql2ym_0','z42yIh2cTWKvcJL2'],
+        ['CCTSJN9NPhs','_UCVIIIY7anohBVp'],
+        ['_v7GP8tqyk4','GetnwPBuq1VZmuIQ'],
+        ['3m0kWO84zfg','uvIYwOJQlCsud0H1'],
+        ['HbLvWXxLDYo','icE9tG1Oo4LOkGIN'],
+        ['e-jEvK5SAN0','8O838be83VCdX4Ee'],
+        ['gfyAmYWWagk','pBC9kF_ufEPl0GmG'],
+        ['ncoexX-LuBo','Qqj3XPlAgi3DRqjw'],
+        ['R7ewQwaI_pw','j-Xn_0c3qUHQp9Qg'],
+        ['LIOH9KYy_T8','O_8Cm0MQXMvLSnlU'],
+        ['1y1kHIgCmBY','i4u00cFXsjGDrkWO'],
+        ['9-PBhdA5FSY','YVGjDWrY34mqtne_'],
+        ['-oGq7kwIukY','W0D26tO_LoizaFY5'],
+        ['L1zaZ8yfStM','4nd4eAXw1jcAr3oS'],
+        ['9rHmorjA0Ss','0WxPvj9-uiJebtIb'],
+        ['u_kDMQk7U4k','ywDYoX0YPU5xjkHx'],
+        ['hghmf2m0D3I','04z9NXiTtg37Ynvi'],
+        ['K-H9hrRIXI4','pYBMh8iOPt4vXmWk'],
+        ['MpRDKVVxj-o','XkrGMdm4Ob-SDzFb'],
+        ['07ojFgFmQDk','K3xZtht4LDqEInYS'],
+        ['jTrUlwin7gY','0vDC4zoXk5xB9BrD'],
+        ['u1gLYQfHAeA','7g7zkAQrinO4iaNQ'],
+        ['7fn3bWPNcUo','p3QydmazW7d5vipr'],
+        ['Mfl3AD6UTlE','kaSLdkHkHtZIphBH',2]
+      ])]
+    },
     monster:{title:'Monster High',description:'Séries, novidades e filmes do universo Monster High.',seasons:[
       {name:'Episódios',items:[
         {title:'De volta à Monster High!',label:'Vídeo oficial',kind:'youtube',video:'PzfSvBniy0U',source:'Monster High Português • Mattel',details:'Vídeo publicado pelo canal oficial brasileiro.'},
@@ -391,7 +458,7 @@
   const SERIES_RECENT=read(SERIES_PROGRESS,{});
   function seriesItems(id){return (strawberrySeriesData(id)?.seasons||[]).flatMap((season,seasonIndex)=>season.items.map((item,index)=>({...item,seasonIndex,index,seasonName:season.name})));}
   function inlineEpisodeMarkup(ep){
-    if(ep.kind==='youtube')return `<iframe title="${safe(ep.title)}" src="${safe(ep.embedUrl||`https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.video)}?rel=0`)}" allow="accelerometer;autoplay;encrypted-media;gyroscope;picture-in-picture;fullscreen" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+    if(ep.kind==='youtube')return `<iframe title="${safe(ep.title)}" src="${safe(ep.embedUrl||`https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.video)}?rel=0`)}" allow="accelerometer;autoplay;encrypted-media;gyroscope;picture-in-picture;fullscreen${safe(ep.extraPermissions||'')}" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
     return `<div class="series-provider-screen"><div>${I('tv','big')}<h3>Assista na fonte oficial</h3><p>Este vídeo não tem incorporação confirmada.</p><a href="${safe(ep.url)}" target="_blank" rel="noopener noreferrer">Abrir fonte ${I('chevron','sm')}</a></div></div>`;
   }
   // O mesmo layout de playlist de Barbie: Life in the Dreamhouse,
@@ -417,16 +484,16 @@
     const coverFor=(item)=>item.kind==='youtube'&&item.video&&!item.embedUrl?.includes('videoseries')
       ?'https://i.ytimg.com/vi/'+encodeURIComponent(item.video)+'/mqdefault.jpg':f.art;
     return `<section class="barbie-dreamhouse cdg-dreamhouse-playlist" aria-label="Playlist de ${safe(data.title)}">
-      <header class="barbie-dreamhouse-heading"><div><span class="barbie-series-kicker">✦ CINEMA DAS GIRLS · SÉRIES</span><h3>${safe(data.title)}</h3><p>${safe(data.description)}</p></div><span class="barbie-series-total">${data.seasons.length} ${data.seasons.length===1?'coleção':'coleções'}</span></header>
+      <header class="barbie-dreamhouse-heading"><div><span class="barbie-series-kicker">✦ CINEMA DAS GIRLS · SÉRIES</span><h3>${safe(data.title)}</h3><p>${safe(data.description)}</p></div><span class="barbie-series-total">${chosen.episodeCount?chosen.items.length+' vídeos':data.seasons.length+(data.seasons.length===1?' coleção':' coleções')}</span></header>
       <div class="barbie-dreamhouse-layout">
         <div class="barbie-dreamhouse-main">
           <div class="barbie-dreamhouse-video">${stage}</div>
           <div class="barbie-player-footer"><div class="barbie-player-actions">
             <button type="button" data-action="series-step" data-step="-1" ${previous?'':'disabled'} aria-label="Episódio anterior">${I('back','sm')} Anterior</button>
             <button type="button" class="barbie-next" data-action="series-step" data-step="1" ${next?'':'disabled'} aria-label="Próximo episódio">Próximo ${I('chevron','sm')}</button>
-          </div><span class="barbie-player-count">${safe(chosen.name)} · ${episodeIndex+1} de ${chosen.items.length}</span></div>
+          </div><span class="barbie-player-count">${safe(chosen.name)} · ${chosen.episodeCount?safe(ep.title)+' de '+chosen.episodeCount:(episodeIndex+1)+' de '+chosen.items.length}</span></div>
         </div>
-        <aside class="barbie-dreamhouse-side"><div class="barbie-dreamhouse-sidebar-head"><strong>Episódios</strong><span>${all.length} itens</span></div>
+        <aside class="barbie-dreamhouse-side"><div class="barbie-dreamhouse-sidebar-head"><strong>Episódios</strong><span>${chosen.episodeCount?chosen.episodeCount+' episódios':all.length===1?'1 vídeo':all.length+' itens'}</span></div>
           <div class="cdg-dreamhouse-season-options">${data.seasons.map((season,i)=>`<button type="button" data-action="series-season" data-season="${safe(season.name)}" class="${i===seasonIndex?'is-selected':''}" aria-pressed="${i===seasonIndex}">${safe(season.name)}</button>`).join('')}</div>
           <div class="barbie-dreamhouse-list">${chosen.items.map((item,index)=>`<button type="button" class="barbie-dreamhouse-item ${index===episodeIndex?'is-active':''}" data-action="series-open" data-season-index="${seasonIndex}" data-episode-index="${index}" aria-pressed="${index===episodeIndex}"><img loading="lazy" decoding="async" src="${safe(coverFor(item))}" alt="Miniatura de ${safe(item.title)}"><span><small>${safe(chosen.name)}</small><strong>${safe(item.title)}</strong></span>${I(item.kind==='youtube'?'play':'chevron','sm')}</button>`).join('')}</div>
         </aside>
@@ -572,7 +639,7 @@
   const MONSTER_ADDED_POSTER_2='assets/images/02/114-936f9aad0ad7.webp';
   const MONSTER_ADDED_POSTER_3='assets/images/02/115-2253c1e37a3b.webp';
   const MONSTER_ADDED_POSTER_4='assets/images/02/116-c38cff23ebfc.webp';
-  function monsterCatalog(f){
+
     const monsterG1Films=[
       {title:'Monster High: O Novo Fantasma da Escola',poster:MONSTER_FANTASMA_POSTER,src:'https://playlistplus.online/play/?filme=Monster%20High%3A%20O%20Novo%20Fantasma%20da%20Escola'},
       {title:'Monster High: Choque de Cultura: Presas x Pelos',poster:MONSTER_CHOQUE_POSTER,src:'https://www.tokyvideo.com/br/embed/645087'},
@@ -595,6 +662,7 @@
       {title:'Monster High: O Filme (2022)',poster:MONSTER_ADDED_POSTER_3,src:'https://www.tokyvideo.com/br/embed/644478'},
       {title:'Monster High: O Filme 2 (2023)',poster:MONSTER_ADDED_POSTER_4,src:'https://www.tokyvideo.com/br/embed/644560'}
     ];
+  function monsterCatalog(f){
     const films=monsterG1Films.map((film,index)=>moviePoster(film.title,film.poster,'monster-watch',`data-kind="film" data-index="${index}"`)).join('');
     const g2Films=monsterG2Films.map((film,index)=>moviePoster(film.title,film.poster,'monster-watch',`data-kind="film" data-index="${index+12}"`)).join('');
     const g3Films=monsterG3Films.map((film,index)=>moviePoster(film.title,film.poster,'monster-watch',`data-kind="film" data-index="${index+14}"`)).join('');
@@ -680,9 +748,21 @@
     document.getElementById('playerModal').classList.add('open');
     document.body.style.overflow='hidden';
   }
-  function catalogTabs(f){return f.id==='myscene'?['Filmes']:f.id==='noite-das-girls'?['Pacotes']:f.id==='crepusculo'?['Filmes','Livros']:['harry-potter'].includes(f.id)?['Filmes','Livros']:['animacoes-assustadoras','terror'].includes(f.id)?['Filmes']:['cinelove','filmes-de-natal'].includes(f.id)?['Filmes']:f.id==='barbie'?['Filmes','Séries','Especiais','Jogos']:f.id==='monster'?['Séries','Filmes','Especiais']:f.id==='moranguinho'?['Filmes','Séries']:['Séries','Especiais']}
-  function releasedFranchise(f){if(f.id==='monster')return monsterCatalog(f);const tabs=catalogTabs(f);if(!tabs.includes(catalogTab))catalogTab=tabs[0];const sectionName=f.id==='noite-das-girls'?'Pacotes':f.id==='cinelove'?'Filmes':f.id==='terror'?'Filmes':catalogTab==='Filmes'?'Filmes':catalogTab==='Jogos'?'Jogos':catalogTab==='Séries'?'Séries':catalogTab==='Temporadas'?'Temporadas':catalogTab==='Especiais'?'Especiais':catalogTab==='Livros'?'Livros':'Episódios';const heading=sectionName+' de '+(f.id==='terror'?'Terror':f.name);return `<div class="franchise-page">${franchiseTop(f)}${franchiseHero(f,true)}
-    ${['cinelove','terror','noite-das-girls','animacoes-assustadoras'].includes(f.id)?'':`<div class="catalog-tabs" role="tablist" aria-label="Conteúdos de ${safe(f.name)}">${tabs.map((t,i)=>`<button class="catalog-tab ${t===catalogTab?'selected':''}" role="tab" aria-selected="${t===catalogTab}" data-action="catalog-tab" data-tab="${t}">${I(t==='Jogos'?'gamepad':t==='Filmes'?'film':t==='Livros'?'card':'tv','sm')} ${safe(t)}</button>`).join('')}</div>`}
+  function catalogTabs(f){return f.id==='my-little-pony'?['Séries','Filmes']:f.id==='myscene'?['Filmes']:f.id==='crepusculo'?['Filmes','Livros']:['harry-potter'].includes(f.id)?['Filmes','Livros']:['animacoes-assustadoras','terror'].includes(f.id)?['Filmes']:['cinelove','filmes-de-natal'].includes(f.id)?['Filmes']:f.id==='barbie'?['Filmes','Séries','Especiais','Jogos']:f.id==='monster'?['Séries','Filmes','Especiais']:f.id==='moranguinho'?['Filmes','Séries']:['Séries','Especiais']}
+  function disneyChannel(f){
+    return `<div class="franchise-page">${franchiseTop(f)}
+      <section class="cdg-disney-channel" aria-labelledby="disney-channel-title">
+        <img src="${safe(f.art)}" alt="" decoding="async">
+        <div>
+          <span class="cdg-channel-status">${I('check','sm')} Acesso liberado</span>
+          <h2 id="disney-channel-title">Disney no Telegram</h2>
+          <p>Assista todos os filmes da Disney em nosso Canal no Telegram super exclusivo só para você!</p>
+          <a href="https://t.me/+fjw84FHCaM1mZjMx" target="_blank" rel="noopener noreferrer">${I('send')} Acessar canal no Telegram</a>
+        </div>
+      </section></div>`;
+  }
+  function releasedFranchise(f){if(f.id==='disney')return disneyChannel(f);if(f.id==='monster')return monsterCatalog(f);const tabs=catalogTabs(f);if(!tabs.includes(catalogTab))catalogTab=tabs[0];const sectionName=f.id==='cinelove'?'Filmes':f.id==='terror'?'Filmes':catalogTab==='Filmes'?'Filmes':catalogTab==='Jogos'?'Jogos':catalogTab==='Séries'?'Séries':catalogTab==='Temporadas'?'Temporadas':catalogTab==='Especiais'?'Especiais':catalogTab==='Livros'?'Livros':'Episódios';const heading=sectionName+' de '+(f.id==='terror'?'Terror':f.name);return `<div class="franchise-page">${franchiseTop(f)}${franchiseHero(f,true)}
+    ${['cinelove','terror','animacoes-assustadoras'].includes(f.id)?'':`<div class="catalog-tabs" role="tablist" aria-label="Conteúdos de ${safe(f.name)}">${tabs.map((t,i)=>`<button class="catalog-tab ${t===catalogTab?'selected':''}" role="tab" aria-selected="${t===catalogTab}" data-action="catalog-tab" data-tab="${t}">${I(t==='Jogos'?'gamepad':t==='Filmes'?'film':t==='Livros'?'card':'tv','sm')} ${safe(t)}</button>`).join('')}</div>`}
     <h2 class="catalog-title catalog-layout-heading">${safe(heading)}</h2>
     ${f.id==='barbie'?releasedCatalog(f,catalogTab):`<section class="catalog-white-panel ${f.id==='cinelove'?'catalog-panel-cinelove':''}" aria-label="${safe(heading)}">${releasedCatalog(f,catalogTab)}</section>`}</div>`}
 
@@ -813,15 +893,29 @@
     const BARBIE_ADVENTURES_POSTER='assets/images/03/168-069178cb616d.webp';
   const MONSTER_G1_POSTER='assets/images/03/169-25c0f1f5f646.webp';
   const BARBIE_LIFE_POSTER='assets/images/03/170-b128afbd9141.webp';
+  const seriesOffers={
+    life:{id:'barbie-dreamhouse',seriesKey:'life',name:'Barbie: Life in the Dreamhouse',art:BARBIE_LIFE_POSTER,price:'R$ 4,50',checkout:'https://pay.lowify.com.br/checkout?product_id=UsauQM',description:'Acompanhe Barbie e seus amigos em Malibu.',features:['7 temporadas']},
+    adventures:{id:'barbie-adventures',seriesKey:'adventures',name:'Barbie Aventuras na Casa dos Sonhos',art:BARBIE_ADVENTURES_POSTER,price:'R$ 4,90',checkout:'https://pay.lowify.com.br/checkout?product_id=rs7WA9',description:'As aventuras de Barbie e sua família na Casa dos Sonhos.',features:['2 temporadas','14 episódios']}
+  };
+  franchises.splice(1,0,...Object.values(seriesOffers));
   const BARBIE_SERIES_CODES={life:'DREAMHOUSE5962',adventures:'CASA1245',myscene:'SCENE02'};
   const BARBIE_SERIES_ACCESS_KEY='cdg_barbie_series_access_v1';
   let barbieSeriesAccess={};
   try{barbieSeriesAccess=JSON.parse(localStorage.getItem(BARBIE_SERIES_ACCESS_KEY)||'{}')||{}}catch(e){barbieSeriesAccess={}}
+  // Reconcilia códigos antigos e novos sem conceder o pacote de filmes.
+  for(const {id,seriesKey} of Object.values(seriesOffers)){
+    if(access[id])barbieSeriesAccess[seriesKey]=true;
+    if(barbieSeriesAccess[seriesKey])access[id]=true;
+  }
   if(barbieSeriesAccess.myscene && !access.myscene){access.myscene=true;saveAccess();}
+  function seriesBack(){
+    return el(active).seriesKey
+      ? `<button class="series-back" type="button" data-action="nav" data-view="explore">${I('back','sm')} Voltar ao catálogo</button>`
+      : `<button class="series-back" type="button" data-action="barbie-series-back">${I('back','sm')} Todas as séries</button>`;
+  }
   function barbieSeriesLockedPage(id){
-    const title=id==='life'?'Barbie: Life in the Dreamhouse':'Barbie Aventuras na Casa dos Sonhos';
-    const cover=id==='life'?BARBIE_LIFE_POSTER:BARBIE_ADVENTURES_POSTER;
-    return `<section class="barbie-series-detail barbie-series-locked"><button class="series-back" type="button" data-action="barbie-series-back">${I('back','sm')} Todas as séries</button><div class="barbie-series-gate"><img src="${cover}" alt="${safe(title)}"><div class="barbie-series-gate-content"><div class="barbie-gate-status"><span class="barbie-series-lock-icon">${I('lock','sm')}</span><span>Conteúdo bloqueado</span></div><h3 class="barbie-gate-series-title">${safe(title)}</h3><p class="barbie-gate-description">Insira seu código para liberar esta série neste navegador.</p><div class="barbie-series-offer"><div class="barbie-gate-price"><strong>R$ 4,90</strong><span>Pagamento único</span></div><a href="${id==='life'?'https://pay.lowify.com.br/checkout?product_id=UsauQM':'https://pay.lowify.com.br/checkout?product_id=rs7WA9'}" target="_blank" rel="noopener noreferrer" class="primary">${I('bag','sm')} Garantir acesso</a></div><form id="barbieSeriesUnlockForm" autocomplete="off"><input type="hidden" name="series" value="${id}"><label for="barbieSeriesCode">Código de acesso</label><div class="barbie-gate-code-row"><input id="barbieSeriesCode" name="code" placeholder="Digite seu código" maxlength="40" required autocomplete="off" autocapitalize="characters" spellcheck="false"><button type="submit" class="primary">${I('unlock','sm')} Desbloquear série</button></div><p class="cdg-code-email-notice" role="note">Você recebe o código de desbloqueio por e-mail, não deixe de verificar a caixa de <strong>Spam!</strong></p></form></div></div></section>`;
+    const {name:title,art:cover,price,checkout}=seriesOffers[id];
+    return `<section class="barbie-series-detail barbie-series-locked">${seriesBack()}<div class="barbie-series-gate"><img src="${cover}" alt="${safe(title)}"><div class="barbie-series-gate-content"><div class="barbie-gate-status"><span class="barbie-series-lock-icon">${I('lock','sm')}</span><span>Conteúdo bloqueado</span></div><h3 class="barbie-gate-series-title">${safe(title)}</h3><p class="barbie-gate-description">Insira seu código para liberar esta série neste navegador.</p><div class="barbie-series-offer"><div class="barbie-gate-price"><strong>${price}</strong><span>Pagamento único</span></div><a href="${checkout}" target="_blank" rel="noopener noreferrer" class="primary">${I('bag','sm')} Garantir acesso</a></div><form id="barbieSeriesUnlockForm" autocomplete="off"><input type="hidden" name="series" value="${id}"><label for="barbieSeriesCode">Código de acesso</label><div class="barbie-gate-code-row"><input id="barbieSeriesCode" name="code" placeholder="Digite seu código" maxlength="40" required autocomplete="off" autocapitalize="characters" spellcheck="false"><button type="submit" class="primary">${I('unlock','sm')} Desbloquear série</button></div><p class="cdg-code-email-notice" role="note">Você recebe o código de desbloqueio por e-mail, não deixe de verificar a caixa de <strong>Spam!</strong></p></form></div></div></section>`;
   }
   const MYSCENE_FILMS=[
     {title:'My Scene: Férias na Jamaica',cover:'assets/images/my-scene/ferias-na-jamaica.webp',embed:'https://www.tokyvideo.com/br/embed/935825'},
@@ -867,23 +961,23 @@
     {title:'Episódio 06',season:2,episode:6,url:'https://playlistplus.online/play/?serie=Barbie%3A%20Aventuras%20na%20Casa%20dos%20Sonhos&s=2&e=6'}
   ];
   let barbieAdventurePlaying=false;
-  function barbieSeriesCatalog(){
-    if(barbieSeriesView!=='myscene'&&BARBIE_SERIES_CODES[barbieSeriesView]&&!barbieSeriesAccess[barbieSeriesView])return barbieSeriesLockedPage(barbieSeriesView);
-    if(barbieSeriesView==='life')return `<div class="barbie-series-detail"><button class="series-back" type="button" data-action="barbie-series-back">${I('back','sm')} Todas as séries</button>${barbieDreamhouseCatalog()}</div>`;
-    if(barbieSeriesView==='adventures'){
+  function barbieSeriesCatalog(seriesView=barbieSeriesView){
+    if(seriesView!=='myscene'&&BARBIE_SERIES_CODES[seriesView]&&!barbieSeriesAccess[seriesView])return barbieSeriesLockedPage(seriesView);
+    if(seriesView==='life')return `<div class="barbie-series-detail">${seriesBack()}${barbieDreamhouseCatalog()}</div>`;
+    if(seriesView==='adventures'){
       const idx=Math.max(0,Math.min(BARBIE_ADVENTURES_VIDEOS.length-1,barbieAdventureIndex));
       const v=BARBIE_ADVENTURES_VIDEOS[idx];
       const cover=BARBIE_ADVENTURES_POSTER;
       const player=barbieAdventurePlaying
         ?`<iframe title="Barbie Aventuras na Casa dos Sonhos — Temporada ${v.season}, Episódio ${v.episode}" src="${safe(v.url)}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin" style="display:block;width:100%;height:100%;border:0;background:#160b18"></iframe>`
         :`<button type="button" class="barbie-dreamhouse-placeholder" data-action="barbie-adventure-start"><img src="${cover}" alt="Cartaz de Barbie Aventuras na Casa dos Sonhos"><span class="barbie-dreamhouse-play"><span class="barbie-play-disc">${I('play','big')}</span><span>Assistir episódio ${v.episode}</span></span></button>`;
-      return `<section class="barbie-series-detail"><button class="series-back" type="button" data-action="barbie-series-back">${I('back','sm')} Todas as séries</button>
+      return `<section class="barbie-series-detail">${seriesBack()}
         <section class="barbie-dreamhouse"><header class="barbie-dreamhouse-heading"><div><span class="barbie-series-kicker">✦ SÉRIE DA BARBIE · 2018</span><h3>Barbie Aventuras na Casa dos Sonhos</h3><p>Temporada ${v.season} · Episódio ${v.episode}</p></div><span class="barbie-series-total">2 temporadas · 14 episódios</span></header>
         <div class="barbie-dreamhouse-layout"><div class="barbie-dreamhouse-main"><div class="barbie-dreamhouse-video">${player}</div>
         <div class="barbie-player-footer"><div class="barbie-player-actions"><button type="button" data-action="barbie-adventure-step" data-step="-1" ${idx===0?'disabled':''}>${I('back','sm')} Anterior</button><button type="button" class="barbie-next" data-action="barbie-adventure-step" data-step="1" ${idx===BARBIE_ADVENTURES_VIDEOS.length-1?'disabled':''}>Próximo ${I('chevron','sm')}</button></div><span class="barbie-player-count">Episódio ${idx+1} de 14</span></div></div>
         <aside class="barbie-dreamhouse-side"><div class="barbie-dreamhouse-sidebar-head"><strong>Episódios</strong><span>14 disponíveis</span></div><div class="barbie-dreamhouse-list">${[1,2].map(season=>`<div class="adventure-season-heading">Temporada ${season}</div>${BARBIE_ADVENTURES_VIDEOS.map((e,i)=>e.season!==season?'':`<button type="button" class="barbie-dreamhouse-item ${i===idx?'is-active':''}" data-action="barbie-adventure-video" data-index="${i}" aria-pressed="${i===idx}"><img loading="lazy" src="${cover}" alt="Cartaz"><span><small>Temporada ${season}</small><strong>Episódio ${String(e.episode).padStart(2,'0')}</strong></span>${I('play','sm')}</button>`).join('')}`).join('')}</div></aside></div></section></section>`;
     }
-    if(barbieSeriesView==='myscene')return unlocked('myscene')?mysceneMovieCatalog():lockedFranchise(el('myscene'));
+    if(seriesView==='myscene')return unlocked('myscene')?mysceneMovieCatalog():lockedFranchise(el('myscene'));
     const items=[
       {id:'myscene',title:'My Scene',year:'2002',subtitle:'3 filmes · 2 disponíveis',visual:`<img src="assets/images/03/171-998cbfdd32e6.webp" alt="Capa da série My Scene" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="series-poster-fallback" hidden>My Scene</span>`},
       {id:'life',title:'Barbie: Life in the Dreamhouse',year:'2012',subtitle:'7 temporadas',visual:`<img src="${BARBIE_LIFE_POSTER}" alt="Cartaz de Barbie Life in the Dreamhouse" loading="lazy">`},
@@ -935,6 +1029,10 @@
     return `<div class="poster-grid">${TWILIGHT_FILMS.map((film,index)=>moviePoster(film.title,film.cover,'twilight-movie',`data-index="${index}"`)).join('')}</div>`;
   }
   function releasedCatalog(f,tab){
+    if(f.id==='my-little-pony'){
+      if(tab==='Séries')return dreamhouseStyleSeriesBrowser(f);
+      return `<div class="catalog-empty">${I('film','big')}<h3>Filmes em breve</h3><p>Os filmes da Geração 4 de My Little Pony vão aparecer aqui.</p></div>`;
+    }
     if(f.id==='myscene'&&tab==='Filmes')return mysceneMovieCatalog();
     if(f.id==='moranguinho'&&tab==='Filmes')return `<div class="poster-grid">${moviePoster('Moranguinho: Doces Sonhos',STRAWBERRY_DREAMS_POSTER,'strawberry-dreams-play')}</div>`;
     if(f.id==='moranguinho'&&tab==='Séries')return (strawberryClassicOpen||strawberryTuttiOpen)
@@ -945,7 +1043,6 @@
     if(f.id==='filmes-de-natal'&&tab==='Filmes')return `<div class="poster-grid christmas-movie-grid">${CHRISTMAS_FILMS.map((film,index)=>moviePoster(film.title,film.cover,'christmas-film',`data-index="${index}"`)).join('')}</div>`;
     if(f.id==='crepusculo'&&tab==='Filmes')return twilightMoviesCatalog();
     if(f.id==='crepusculo'&&tab==='Livros')return `<div class="poster-grid twilight-books-grid"><a class="poster-card twilight-book-card" href="https://drive.google.com/drive/folders/11jXzRexcIpsNDcj6wiUTHGS6ltA4DRe-?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Abrir Saga Crepúsculo - Box de Livros no Google Drive"><span class="poster-cover"><img loading="lazy" src="assets/images/03/182-6f6bb4be7309.webp" alt="Capa Saga Crepúsculo - Box de Livros"><span class="poster-play">${I('play')}</span></span><strong>Saga Crepúsculo - Box de Livros</strong></a></div>`;
-    if(f.id==='noite-das-girls')return `<div class="night-inside">${cards(['harry-potter','terror','crepusculo','animacoes-assustadoras'].map(el))}</div>`;
     if(f.id!=='barbie'&&tab==='Séries'&&SERIES[f.id])return ['espias','hello-kitty','bratz'].includes(f.id)?dreamhouseStyleSeriesBrowser(f):seriesBrowser(f);
     if(f.id!=='barbie'&&tab==='Especiais'&&SERIES[f.id])return ['espias','hello-kitty','bratz'].includes(f.id)?dreamhouseStyleSeriesBrowser(f):seriesBrowser(f);
     if(f.id==='terror'&&tab==='Filmes')return terrorMoviesCatalog();
@@ -962,8 +1059,146 @@
   function purchasePage(){const f=el(active);const msg=encodeURIComponent('Olá! Quero garantir acesso ao pacote '+f.name+' do Cinema das Girls. Como faço para comprar?');return `<div class="page-wrap centred"><button class="back-button" style="display:flex" data-action="franchise" data-id="${f.id}">${I('back','sm')} Voltar</button><div class="section-panel"><img src="${f.art}" alt="${safe(f.name)}" style="width:145px;height:155px;object-fit:cover;border-radius:18px;margin:0 auto 16px;border:1px solid #f6bbda"><h1>${safe(f.name)}</h1><p class="page-subtitle">Garanta seu pacote e receba as instruções para acessar os conteúdos.</p><div class="price-line cdg-purchase-price" style="margin-top:20px"><span>Pagamento único</span>${promoPrice(f)}</div>${f.checkout?`<p class="page-subtitle" style="margin-bottom:19px">Pagamento único pela página de compra.</p><a class="primary block" href="${safe(f.checkout)}" target="_blank" rel="noopener noreferrer">${I('bag','sm')} Garantir acesso</a>`:`<p class="page-subtitle" style="margin-bottom:19px">Fale com nossa equipe pelo WhatsApp para saber como garantir o pacote.</p><a class="primary block" href="https://wa.me/5521984598649?text=${msg}" target="_blank" rel="noopener noreferrer">${I('whatsapp','sm')} Consultar acesso pelo WhatsApp</a>`}<button class="secondary" data-action="nav" data-view="redeem" style="width:100%;margin-top:11px">${I('unlock','sm')} Desbloquear pacote</button></div></div>`}
 
   function redeemPage(){return `<div class="centred"><button class="back-button" style="display:flex" data-action="nav" data-view="library">${I('back','sm')} Minha biblioteca</button><div class="section-panel"><div class="huge-icon">${I('lock','big')}</div><h1>Desbloquear pacote</h1><p class="page-subtitle">Digite o código que você recebeu após a compra.</p><form id="redeemForm"><input class="code-input" name="unlockCode" id="unlockCode" autocomplete="off" maxlength="40" placeholder="SEU CÓDIGO" value="${safe(redeemPrefill)}" aria-label="Código de acesso" required><button class="primary block" type="submit">${I('unlock','sm')} Desbloquear</button><p class="cdg-code-email-notice" role="note">Você recebe o código de desbloqueio por e-mail, não deixe de verificar a caixa de <strong>Spam!</strong></p></form></div></div>`}
-  function favoriteTag(){return favoriteList.includes('Barbie – Live Action')?`<button class="secondary" data-action="favorite" data-title="Barbie – Live Action">${I('heart','sm')} Remover da lista</button>`:`<button class="secondary" data-action="favorite" data-title="Barbie – Live Action">${I('heart','sm')} Adicionar à minha lista</button>`}
-  function favoritesPage(){return `<div class="page-wrap">${block('Minha lista','Guarde seus conteúdos favoritos para encontrar mais rápido.')}${favoriteList.length?`<div class="catalog-grid">${favoriteList.map(t=>`<div class="catalog-card"><img src="assets/images/03/167-d23172896e1d.webp" alt="Capa Barbie Live Action" style="object-fit:contain;background:#ffd1e8"><div class="description"><h3>${safe(t)}</h3><p>Salvo nos favoritos deste navegador</p><button class="primary small" data-action="play">${I('play','sm')} Assistir</button></div></div>`).join('')}</div>`:`<div class="empty-state">${I('heart','big')}<h3>Sua lista está vazia</h3><p>Toque no coração de um filme para adicioná-lo aqui.</p></div>`}</div>`}
+  // IDs independentes da ordem dos cartazes. A lista salva só esses IDs.
+  const titles = new Map(), byCard = new Map();
+  let listFilter = 'Todos';
+  function registerTitles(){
+    function filmGroup(packageId,action,films){
+      films.forEach((film,index)=>{
+        if(film.comingSoon) return;
+        const owner = action==='special-film' && index===0 ? 'espias' : packageId;
+        const id = action+':'+fold(film.title).replace(/[^a-z0-9]+/g,'-').replace(/-$/,'');
+        const item={id,packageId:owner,kind:'Filme',title:film.title,cover:film.cover||film.poster,action,index,film};
+        if(!titles.has(id))titles.set(id,item);
+        byCard.set(action+':'+index,titles.get(id));
+      });
+    }
+    filmGroup('barbie','barbie-movie',BARBIE_FILMS);
+    filmGroup('barbie','play',[{title:'Barbie – Live Action (2023)',cover:'assets/images/03/167-d23172896e1d.webp'}]);
+    filmGroup('barbie','special-film',NEW_SPECIAL_FILMS);
+    filmGroup('monster','monster-watch',[...monsterG1Films,...monsterG2Films,...monsterG3Films]);
+    filmGroup('myscene','myscene-film-open',MYSCENE_FILMS);
+    filmGroup('cinelove','cinelove-movie',CINELOVE_FILMS);
+    filmGroup('filmes-de-natal','christmas-film',CHRISTMAS_FILMS);
+    filmGroup('harry-potter','harry-potter-catalog-film',HARRY_POTTER_MOVIES);
+    filmGroup('terror','terror-catalog-film',TERROR_ALL_FILMS);
+    filmGroup('crepusculo','twilight-movie',TWILIGHT_FILMS);
+    filmGroup('animacoes-assustadoras','animacoes-film',ANIMACOES_ASSUSTADORAS_FILMS);
+    filmGroup('moranguinho','strawberry-dreams-play',[{title:'Moranguinho: Doces Sonhos',cover:STRAWBERRY_DREAMS_POSTER}]);
+    function series(packageId,key,title,cover,card){
+      const id='series:'+key;
+      const item={id,packageId,key,title,cover,kind:'Série'};
+      titles.set(id,item);
+      if(card)byCard.set(card,item);
+    }
+    series(seriesOffers.life.id,'life','Barbie: Life in the Dreamhouse',BARBIE_LIFE_POSTER,'life');
+    series(seriesOffers.adventures.id,'adventures','Barbie Aventuras na Casa dos Sonhos',BARBIE_ADVENTURES_POSTER,'adventures');
+    series('monster','g1','Monster High',el('monster').art,'monster-series-g1-open');
+    series('monster','g2','Monster High: Aventuras do Esquadrão Monstro',MONSTER_GHOUL_POSTER,'monster-series-g2-open');
+    series('moranguinho','classic','Moranguinho Clássica',STRAWBERRY_CLASSIC_POSTER,'strawberry-classic-open');
+    series('moranguinho','tutti','Moranguinho: Aventuras em Tutti Frutti',STRAWBERRY_TUTTI_POSTER,'strawberry-tutti-open');
+    for(const [id,data] of Object.entries(SERIES)){
+      if(!['monster','moranguinho'].includes(id))series(id,id,data.title,el(id).art);
+    }
+    favoriteList=readFavorites();
+  }
+  function readFavorites(){
+    const saved=read(STORE_FAV,[]);
+    if(!Array.isArray(saved))return [];
+    return [...new Set(saved.map(id=>id==='Barbie – Live Action'?byCard.get('play:0').id:id).filter(id=>titles.has(id)))];
+  }
+  function canWatch(item){
+    return unlocked(item.packageId);
+  }
+  function openTitle(item){
+    if(!item)return;
+    const {packageId,key,action,index,film}=item;
+    if(key || !unlocked(packageId)){
+      active=packageId;
+      catalogTab=key?'Séries':catalogTabs(el(active))[0];
+      seriesSeason='';currentEpisode=null;
+      strawberryClassicOpen=key==='classic';strawberryTuttiOpen=key==='tutti';
+      barbieSeriesView=packageId==='barbie'&&key?key:'gallery';
+      dreamhousePlaying=false;barbieAdventurePlaying=false;
+      monsterSection=key?'Séries':'Filmes';
+      monsterSeriesView=packageId==='monster'&&key?key:'gallery';
+      monsterSeasonPlaying=false;
+      navigate('franchise');
+      return;
+    }
+    switch(action){
+      case 'barbie-movie':return openBarbieMovie(index);
+      case 'play':return openPlayer();
+      case 'monster-watch':return openMonsterPlayer('film',index);
+      case 'cinelove-movie':return openCineLoveMovie(index);
+      case 'myscene-film-open':return openMySceneFilm(index);
+      case 'strawberry-dreams-play':return openStrawberryDreams();
+      default:
+        if(film.embed||film.url)return openPlayer(item.title,film.embed||film.url,'');
+        toast('Vídeo em breve.');
+    }
+  }
+  function heart(item,detail=false){
+    const on=favoriteList.includes(item.id);
+    const label=(on?'Remover da Minha Lista':'Adicionar à Minha Lista')+' — '+item.title;
+    return `<button type="button" class="cdg-heart${detail?' cdg-heart-detail':''}" data-action="favorite" data-fav="${safe(item.id)}" aria-pressed="${on}" aria-label="${safe(label)}" title="${safe(label)}">${I(on?'heart-solid':'heart')}${detail?(on?'Na Minha Lista':'Adicionar série à Minha Lista'):''}</button>`;
+  }
+  function attachHearts(){
+    // Botões irmãos: o coração nunca dispara o player do cartaz.
+    for(const card of app.querySelectorAll('button.poster-card,button.barbie-series-card,button.mh-series-poster-card,button.cdg-home-series-card,button.search-result-card')){
+      const d=card.dataset;
+      const item=d.titleId?titles.get(d.titleId):byCard.get(d.series||d.action)||byCard.get(d.action+':'+(d.specialIndex||d.index||0));
+      if(!item)continue;
+      const box=document.createElement('div');
+      box.className='cdg-save-wrap';
+      card.replaceWith(box);
+      box.append(card);
+      box.insertAdjacentHTML('beforeend',heart(item));
+    }
+    if(view!=='franchise'||!unlocked(active))return;
+    const standalone=el(active).seriesKey;
+    if(standalone){
+      app.querySelector('.series-back')?.insertAdjacentHTML('afterend',heart(titles.get('series:'+standalone),true));
+      return;
+    }
+    let key=active;
+    if(active==='monster')key=monsterSection==='Séries'?monsterSeriesView:null;
+    else if(catalogTab!=='Séries')return;
+    else if(active==='barbie')key=barbieSeriesView;
+    else if(active==='moranguinho')key=strawberryClassicOpen?'classic':strawberryTuttiOpen?'tutti':null;
+    const item=titles.get('series:'+key);
+    if(item)app.querySelector('.catalog-layout-heading')?.insertAdjacentHTML('afterend',heart(item,true));
+  }
+  function favoritesPage(){
+    const items=favoriteList.map(id=>titles.get(id)).filter(item=>listFilter==='Todos'||item.kind==='Filme'&&listFilter==='Filmes'||item.kind==='Série'&&listFilter==='Séries');
+    const filters=['Todos','Filmes','Séries'].map(name=>`<button type="button" class="pill ${listFilter===name?'active':''}" aria-pressed="${listFilter===name}" data-action="list-filter" data-filter="${name}">${name}</button>`).join('');
+    return `<section class="page-wrap cdg-list">${block('Minha Lista','Filmes e séries que você quer assistir, salvos neste navegador.')}
+      <div class="filters">${filters}</div>
+      ${items.length?searchContentCards(items):`<div class="empty-state">${I('heart','big')}<h3>${favoriteList.length?'Nenhum título neste filtro':'Sua lista está vazia'}</h3><p>Toque no coração de um filme ou série para guardar aqui.</p><button class="secondary" data-action="nav" data-view="home">Explorar o catálogo</button></div>`}
+    </section>`;
+  }
+  function refreshHearts(){
+    if(view==='favorites'||view==='account'){render();return;}
+    for(const btn of app.querySelectorAll('[data-fav]')){
+      btn.outerHTML=heart(titles.get(btn.dataset.fav),btn.classList.contains('cdg-heart-detail'));
+    }
+  }
+  function toggleFavorite(id){
+    if(!titles.has(id))return;
+    const remove=favoriteList.includes(id);
+    const next=remove?favoriteList.filter(x=>x!==id):[id,...favoriteList];
+    try{localStorage.setItem(STORE_FAV,JSON.stringify(next));}
+    catch{toast('Não foi possível salvar a lista neste navegador.');return;}
+    favoriteList=next;
+    refreshHearts();
+    app.querySelector('[data-fav="'+id+'"]')?.focus({preventScroll:true});
+    toast(remove?'Removido da Minha Lista.':'Adicionado à Minha Lista!');
+  }
+  window.addEventListener('storage',event=>{
+    if(event.key===STORE_FAV||event.key===null){favoriteList=readFavorites();refreshHearts();}
+  });
+  function openStrawberryDreams(){openPlayer('Moranguinho: Doces Sonhos','https://www.youtube-nocookie.com/embed/kJ_mFaxidgA?rel=0','');}
+
   function tvHelpPage(){
     const methods=[
       {name:'Navegador da Smart TV',sub:'Sem celular e sem cabos',alt:'Sala rosa com a TV exibindo Cinema das Girls',image:TV_METHOD_ART[0],steps:[['Conecte à internet','Ligue a Smart TV e conecte-a ao Wi-Fi.'],['Abra o navegador','Entre no navegador da TV e digite o endereço do Cinema das Girls.'],['Escolha seu filme','Acesse um pacote liberado e toque em Assistir.']],tip:'Alguns navegadores de Smart TVs podem não ser compatíveis com o player.'},
@@ -989,7 +1224,9 @@
       const binary=atob(GAMES_PAGE_BASE64);
       const bytes=new Uint8Array(binary.length);
       for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);
-      frame.addEventListener('load',()=>{try{const doc=frame.contentDocument;const resize=()=>{const h=Math.max(doc.documentElement.scrollHeight,doc.body.scrollHeight);frame.style.height=Math.max(700,h+24)+'px'};resize();if(typeof ResizeObserver!=='undefined')new ResizeObserver(resize).observe(doc.body);setTimeout(resize,350);}catch(e){frame.style.height='2200px'}},{once:true});
+      frame.addEventListener('load',()=>{try{const doc=frame.contentDocument;
+        doc.addEventListener('contextmenu', event=>event.preventDefault(), true);
+        const resize=()=>{const h=Math.max(doc.documentElement.scrollHeight,doc.body.scrollHeight);frame.style.height=Math.max(700,h+24)+'px'};resize();if(typeof ResizeObserver!=='undefined')new ResizeObserver(resize).observe(doc.body);setTimeout(resize,350);}catch(e){frame.style.height='2200px'}},{once:true});
       frame.srcdoc=new TextDecoder('utf-8').decode(bytes);
     }catch(error){
       frame.srcdoc='<html><body style="padding:28px;font-family:Arial;background:#fff0f8;color:#a91765"><h1>Jogos do Cinema das Girls</h1><p>Abra esta página em um navegador atualizado para iniciar os jogos.</p></body></html>';
@@ -1024,8 +1261,8 @@
     const displayed=app.querySelector('.home-uniform-hero, .cdg-blackfriday-banner');if(displayed){const temp=document.createElement('div');temp.innerHTML=heroMarkup();displayed.replaceWith(temp.firstElementChild)}
     restartHeroRotation();
   },{passive:true});
-  function render(){document.body.classList.toggle('locked-route',view==='franchise'&&!unlocked(active));document.body.classList.toggle('barbie-open',view==='franchise'&&active==='barbie'&&unlocked(active));let output;if(view==='home')output=homepage();else if(view==='explore')output=explorePage();else if(view==='library')output=libraryPage();else if(view==='franchise')output=franchisePage();else if(view==='purchase')output=purchasePage();else if(view==='redeem')output=redeemPage();else if(view==='favorites')output=favoritesPage();else if(view==='account')output=accountPage();else if(view==='tvhelp')output=tvHelpPage();else if(view==='games')output=gamesPage();else output=defaultHome();app.innerHTML=output;if(document.getElementById('gamesEmbedded'))openEmbeddedGames();document.querySelectorAll('#bottomNav .nav-item').forEach(item=>item.classList.toggle('active',item.dataset.view===(view==='franchise'||view==='purchase'?'explore':view==='redeem'?'library':view==='favorites'||view==='tvhelp'?'account':view)));document.querySelectorAll('.top-nav-link[data-view]').forEach(item=>{const activeView=(view==='franchise'||view==='purchase')?'explore':view;item.classList.toggle('is-active',item.dataset.view===activeView);if(item.dataset.view===activeView){item.setAttribute('aria-current','page')}else{item.removeAttribute('aria-current')}});saveAccess();restartHeroRotation();requestAnimationFrame(updateShelfButtons)}
-  function navigate(next,skipScroll=false){view=next;search='';if(view==='home'){selectedTab='Lançamentos';heroIndex=0;}if(view==='franchise'&&active==='barbie')heroIndex=0;closeDrawer();render();if(!skipScroll)window.scrollTo({top:0,behavior:'instant'})}
+  function render(){document.body.classList.toggle('locked-route',view==='franchise'&&!unlocked(active));document.body.classList.toggle('barbie-open',view==='franchise'&&active==='barbie'&&unlocked(active));let output;if(view==='home')output=homepage();else if(view==='explore')output=explorePage();else if(view==='library')output=libraryPage();else if(view==='franchise')output=franchisePage();else if(view==='purchase')output=purchasePage();else if(view==='redeem')output=redeemPage();else if(view==='favorites')output=favoritesPage();else if(view==='account')output=accountPage();else if(view==='tvhelp')output=tvHelpPage();else if(view==='games')output=gamesPage();else output=defaultHome();app.innerHTML=output;attachHearts();if(document.getElementById('gamesEmbedded'))openEmbeddedGames();document.querySelectorAll('#bottomNav .nav-item').forEach(item=>item.classList.toggle('active',item.dataset.view===(view==='franchise'||view==='purchase'?'explore':view==='redeem'?'library':view==='favorites'||view==='tvhelp'?'account':view)));document.querySelectorAll('.top-nav-link[data-view]').forEach(item=>{const activeView=(view==='franchise'||view==='purchase')?'explore':view;item.classList.toggle('is-active',item.dataset.view===activeView);if(item.dataset.view===activeView){item.setAttribute('aria-current','page')}else{item.removeAttribute('aria-current')}});saveAccess();restartHeroRotation();requestAnimationFrame(updateShelfButtons)}
+  function navigate(next,skipScroll=false){if(next==='favorites')listFilter='Todos';view=next;search='';if(view==='home'){selectedTab='Lançamentos';heroIndex=0;}if(view==='franchise'&&active==='barbie')heroIndex=0;closeDrawer();render();if(!skipScroll)window.scrollTo({top:0,behavior:'instant'})}
   function closeDrawer(){document.getElementById('drawer').classList.remove('open');document.getElementById('drawerOverlay').classList.remove('open')}
   function openBarbieMovie(index){
     if(!unlocked('barbie')){active='barbie';navigate('franchise');return}
@@ -1073,7 +1310,7 @@
     currentEpisode=null;document.querySelector('#playerModal header strong').textContent='Barbie – Live Action (2023)';const liveHint=document.querySelector('#playerModal .player-hint');liveHint.textContent='';liveHint.style.display='none';if(!unlocked('barbie')){active='barbie';navigate('franchise');toast('Desbloqueie Barbie para assistir.');return}document.getElementById('playerHolder').innerHTML='<iframe title="Barbie Live Action – Tokyvideo" src="https://www.tokyvideo.com/br/embed/742622" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';document.getElementById('playerModal').classList.add('open');document.body.style.overflow='hidden'}
   function closePlayer(){document.getElementById('playerHolder').innerHTML='';document.getElementById('playerModal').classList.remove('open');document.body.style.overflow=''}
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.getElementById('playerModal').classList.contains('open')){closePlayer();}});
-  function toggleFavorite(name){if(favoriteList.includes(name)){favoriteList=favoriteList.filter(x=>x!==name);toast('Removido da sua lista.')}else{favoriteList.push(name);toast('Adicionado à sua lista!')}saveFav();render()}
+
   async function copyCode(){try{await navigator.clipboard.writeText(purchaseCode);toast('Código copiado!')}catch{toast('Selecione e copie o código exibido.')}}
   document.addEventListener('keydown',event=>{if(event.key==='Escape'){const m=document.getElementById('profileDropdown');if(m){m.hidden=true;const tr=document.querySelector('.profile-trigger');if(tr)tr.setAttribute('aria-expanded','false')}}});
   document.addEventListener('click',event=>{
@@ -1098,17 +1335,11 @@
       return;
     }
     if(act==='nav'){const menu=document.getElementById('profileDropdown');if(menu){menu.hidden=true;const trig=document.querySelector('.profile-trigger');if(trig)trig.setAttribute('aria-expanded','false')}navigate(b.dataset.view);return}
-    if(act==='franchise'){active=b.dataset.id;catalogTab=(['barbie','cinelove','moranguinho','myscene'].includes(active))?'Filmes':'Séries';seriesSeason='';currentEpisode=null;strawberryClassicOpen=false;strawberryTuttiOpen=false;navigate('franchise');return}
+    if(act==='franchise'){active=b.dataset.id;dreamhousePlaying=false;barbieAdventurePlaying=false;barbieSeriesView='gallery';catalogTab=(['barbie','cinelove','moranguinho','myscene'].includes(active))?'Filmes':'Séries';seriesSeason='';currentEpisode=null;strawberryClassicOpen=false;strawberryTuttiOpen=false;navigate('franchise');return}
     if(act==='search-content'){
       const id=b.dataset.package;
       if(!unlocked(id)){active=id;catalogTab=catalogTabs(el(id))[0];navigate('franchise');return;}
       const kind=b.dataset.kind,index=Number(b.dataset.index)||0;
-      if(kind==='barbie-movie'){openBarbieMovie(index);return;}
-      if(kind==='cinelove-movie'){openCineLoveMovie(index);return;}
-      if(kind==='harry-potter-catalog-film'){const film=HARRY_POTTER_MOVIES[index];if(film)openPlayer(film.title,film.embed,'');return;}
-      if(kind==='christmas-film'){const movie=CHRISTMAS_FILMS[index];if(movie)openPlayer(movie.title,movie.embed,'');return;}
-      if(kind==='terror-catalog-film'){const film=TERROR_ALL_FILMS[index];if(film&&!film.comingSoon&&film.embed)openPlayer(film.title,film.embed,'');return;}
-      if(kind==='play'){openPlayer();return;}
       active=id;catalogTab=kind==='dreamhouse-search'?'Séries':kind==='series-search'?'Séries':catalogTabs(el(id))[0];
       seriesSeason='';currentEpisode=null;
       if(kind==='dreamhouse-search'){dreamhouseSeasonIndex=index;dreamhousePlaying=true;}
@@ -1133,13 +1364,13 @@
     if(act==='monster-series-back'){monsterSeriesView='gallery';monsterSeasonPlaying=false;render();return}
     if(act==='monster-section'){monsterSection=b.dataset.section||'Séries';monsterSeriesView='gallery';render();return}
     if(act==='catalog-tab'){catalogTab=b.dataset.tab;if(active==='moranguinho'){strawberryClassicOpen=false;strawberryTuttiOpen=false;}if(catalogTab==='Séries')barbieSeriesView='gallery';render();return}
-    if(act==='home-barbie-series'){active='barbie';barbieSeriesView=b.dataset.series||'gallery';catalogTab='Séries';navigate('franchise');return;}
+    if(act==='home-barbie-series'){openTitle(titles.get('series:'+b.dataset.series));return;}
     if(act==='barbie-series-open'){if(b.dataset.series==='myscene'){active='myscene';catalogTab='Filmes';navigate('franchise');return;}barbieSeriesView=b.dataset.series||'gallery';barbieAdventureIndex=0;barbieAdventurePlaying=false;mysceneFilmIndex=0;myscenePlaying=false;render();return}
     if(act==='barbie-series-back'){barbieSeriesView='gallery';render();return}
     if(act==='barbie-adventure-video'){barbieAdventureIndex=Math.max(0,Math.min(BARBIE_ADVENTURES_VIDEOS.length-1,Number(b.dataset.index)||0));barbieAdventurePlaying=false;render();return}
     if(act==='myscene-film-open'){openMySceneFilm(Number(b.dataset.index)||0);return}
     if(act==='series-start'){openSeriesEpisode(Number(b.dataset.seasonIndex)||0,Number(b.dataset.episodeIndex)||0);return}
-    if(act==='strawberry-dreams-play'){openPlayer('Moranguinho: Doces Sonhos','https://www.youtube-nocookie.com/embed/kJ_mFaxidgA?rel=0','');return}
+    if(act==='strawberry-dreams-play'){openStrawberryDreams();return}
     if(act==='strawberry-classic-open'){strawberryClassicOpen=true;strawberryTuttiOpen=false;seriesSeason='';currentEpisode=null;render();return}
     if(act==='strawberry-tutti-open'){strawberryClassicOpen=false;strawberryTuttiOpen=true;seriesSeason='';currentEpisode=null;render();return}
     if(act==='strawberry-classic-back'){strawberryClassicOpen=false;strawberryTuttiOpen=false;seriesSeason='';currentEpisode=null;render();return}
@@ -1180,7 +1411,9 @@
       openPlayer('Harry Potter e a Pedra Filosofal','https://www.tokyvideo.com/br/embed/622423','');
       return;
     }
-    if(act==='favorite'){toggleFavorite(b.dataset.title);return}
+    if(act==='favorite'){toggleFavorite(b.dataset.fav);return}
+    if(act==='open-title'){openTitle(titles.get(b.dataset.titleId));return}
+    if(act==='list-filter'){listFilter=b.dataset.filter;render();return}
     if(act==='unavailable'){toast('Conteúdo indisponível no momento: '+b.dataset.title);return}
     if(act==='buy'){active=b.dataset.id;const f=el(active);if(f.checkout){window.open(f.checkout,'_blank','noopener,noreferrer');return}navigate('purchase');return}
   });
@@ -1196,13 +1429,19 @@
     const series=Object.keys(BARBIE_SERIES_CODES).find(id=>BARBIE_SERIES_CODES[id]===code);
     const found=Object.keys(DEMO_CODES).find(id=>DEMO_CODES[id]===code);
     if(!found&&!series)return null;
-    if(found){access[found]=true;if(found==='noite-das-girls')['harry-potter','crepusculo','terror','animacoes-assustadoras'].forEach(id=>access[id]=true);}
-    if(series&&series!=='myscene')barbieSeriesAccess[series]=true;
+    // Resgates anteriores continuam válidos para os quatro títulos individuais.
+    if(found==='noite-das-girls'){
+      ['harry-potter','crepusculo','terror','animacoes-assustadoras'].forEach(id=>access[id]=true);
+      saveAccess();
+      return {legacyBundle:true};
+    }
+    if(found)access[found]=true;
+    if(seriesOffers[series]){barbieSeriesAccess[series]=true;access[seriesOffers[series].id]=true;}
     if(found==='barbie-dreamhouse')barbieSeriesAccess.life=true;
     if(series==='myscene')access.myscene=true;
     saveAccess();
     try{localStorage.setItem(BARBIE_SERIES_ACCESS_KEY,JSON.stringify(barbieSeriesAccess))}catch(e){}
-    return {found,series};
+    return {found:seriesOffers[series]?.id||found,series};
   }
   document.addEventListener('submit',event=>{
     if(event.target.id!=='barbieSeriesUnlockForm')return;
@@ -1211,12 +1450,12 @@
     const entered=(event.target.elements.code.value||'').trim().toUpperCase().replace(/[\s-]/g,'');
     const result=redeemAnyCode(entered);
     if(!result){toast('Código inválido. Confira e tente novamente.');return;}
-    if(result.all){barbieSeriesView='gallery';navigate('library');toast('Todos os pacotes foram liberados neste navegador!');return;}
+    if(result.legacyBundle){navigate('library');toast('Os quatro pacotes estão na sua biblioteca.');return;}if(result.all){barbieSeriesView='gallery';navigate('library');toast('Todos os pacotes foram liberados neste navegador!');return;}
     if(result.series===id||(id==='life'&&result.found==='barbie-dreamhouse')){render();toast('Série desbloqueada neste navegador!');return;}
-    if(result.found&&franchises.some(f=>f.id===result.found)){active=result.found;navigate('franchise');toast(el(result.found).name+' liberado neste navegador!');return;}
+    if(result.found&&franchises.some(f=>f.id===result.found)){active=result.found;catalogTab=catalogTabs(el(active))[0];dreamhousePlaying=false;barbieAdventurePlaying=false;barbieSeriesView='gallery';navigate('franchise');toast(el(result.found).name+' liberado neste navegador!');return;}
     barbieSeriesView=result.series||'gallery';active='barbie';navigate('franchise');toast('Código aceito! Pacote correspondente liberado.');
   });
-  document.addEventListener('submit',event=>{if(event.target.id!=='redeemForm')return;event.preventDefault();const result=redeemAnyCode(event.target.elements.unlockCode.value);if(!result){toast('Código não encontrado. Confira e tente novamente.');return;}redeemPrefill='';if(result.all){barbieSeriesView='gallery';navigate('library');toast('Todos os pacotes foram liberados neste navegador!');return;}if(result.found&&franchises.some(f=>f.id===result.found)){active=result.found;navigate('franchise');toast(el(result.found).name+' liberado neste navegador!');return;}active='barbie';barbieSeriesView=result.series||'gallery';navigate('franchise');toast('Série liberada neste navegador!');});
+  document.addEventListener('submit',event=>{if(event.target.id!=='redeemForm')return;event.preventDefault();const result=redeemAnyCode(event.target.elements.unlockCode.value);if(!result){toast('Código não encontrado. Confira e tente novamente.');return;}redeemPrefill='';if(result.legacyBundle){navigate('library');toast('Os quatro pacotes estão na sua biblioteca.');return;}if(result.all){barbieSeriesView='gallery';navigate('library');toast('Todos os pacotes foram liberados neste navegador!');return;}if(result.found&&franchises.some(f=>f.id===result.found)){active=result.found;catalogTab=catalogTabs(el(active))[0];dreamhousePlaying=false;barbieAdventurePlaying=false;barbieSeriesView='gallery';navigate('franchise');toast(el(result.found).name+' liberado neste navegador!');return;}active='barbie';barbieSeriesView=result.series||'gallery';navigate('franchise');toast('Série liberada neste navegador!');});
   document.addEventListener('input',event=>{if(event.target.id==='search'){search=event.target.value;const start=event.target.selectionStart;render();const box=document.getElementById('search');if(box){box.focus();box.setSelectionRange(start,start)}}else if(event.target.id==='unlockCode'){redeemPrefill=event.target.value}});
   document.getElementById('playerModal').addEventListener('click',event=>{if(event.target.id==='playerModal')closePlayer()});
   document.addEventListener('keydown',event=>{if(event.key==='Escape'){closePlayer();closeDrawer()}});
@@ -1240,6 +1479,7 @@
     document.body.appendChild(backdrop);
     backdrop.querySelector('.cdg-bf-popup-close').focus({preventScroll:true});
   }
+  registerTitles();
   render();
   showNatalPopup();
 })();
