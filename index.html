@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/images/login/fundo-cinema-das-girls.webp" fetchpriority="high">
-  <link rel="stylesheet" href="assets/css/site.css?v=20261208-natal-v3">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261227-disney-v9">
   <link rel="stylesheet" href="assets/css/mobile-banners.css?v=20261119-mobile2">
   <link rel="stylesheet" href="assets/css/ajustes-banners-monster.css?v=20261119-mobile2">
   <link rel="stylesheet" href="assets/css/player-unificado.css">
@@ -132,8 +132,18 @@
     img { -webkit-user-drag: none; user-drag: none; }
     img, .brand-logo-img { -webkit-user-select: none; user-select: none; }
   </style>
+<script id="cdg-copy-protection-script">
+    document.addEventListener('contextmenu', function (event) {
+      event.preventDefault();
+    }, true);
+    document.addEventListener('dragstart', function (event) {
+      if (event.target.closest('img')) event.preventDefault();
+    });
+  </script>
+
 </head>
 <body>
+
   <main id="cdgLoginGate" class="cdg-login" role="main" aria-label="Entrar no Cinema das Girls">
     <div class="cdg-login-glow cdg-login-glow-a" aria-hidden="true"></div>
     <div class="cdg-login-glow cdg-login-glow-b" aria-hidden="true"></div>
@@ -281,17 +291,10 @@
     <div class="player-box"><header><strong>Barbie – Live Action (2023)</strong><button class="icon-btn" data-action="close-player" aria-label="Fechar player"><svg class="icon"><use href="#i-x"/></svg></button></header><div class="iframe-holder" id="playerHolder"></div><p class="player-hint" aria-hidden="true"></p></div>
   </div>
   <div id="toast" class="toast" role="status"></div>
-<script src="assets/js/login.js?v=20261119-recuperacao-v4-clique"></script>
-<script src="assets/js/site.js?v=20261208-natal-v4-hp"></script>
+<script src="assets/js/login.js?v=20261219-login-v2"></script>
+<script src="assets/js/site.js?v=20261228-menu-v14"></script>
 
-  <script id="cdg-copy-protection-script">
-    // Protege imagens sem interferir em formulários, links, botões ou players.
-    document.addEventListener('contextmenu', function (event) {
-      if (event.target.closest('img')) event.preventDefault();
-    });
-    document.addEventListener('dragstart', function (event) {
-      if (event.target.closest('img')) event.preventDefault();
-    });
-  </script>
+
+
 </body>
 </html>
